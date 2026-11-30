@@ -1,61 +1,5 @@
 [
   {
-    "id": "quantum:ps_events:3781:delta:0",
-    "guid": "ps_events:3781:delta:0",
-    "sources": [
-      "quantum"
-    ],
-    "platform": "princeton-site-builder",
-    "startsAt": "2026-10-26T16:10:00Z",
-    "endsAt": "2026-10-26T17:10:00Z",
-    "startTime": "2026-10-26T12:10:00",
-    "endTime": "2026-10-26T13:10:00",
-    "timezone": "America/New_York",
-    "title": "Trading coherence for randomness in quantum algorithms",
-    "speakers": [
-      {
-        "name": "Aram Harrow",
-        "affiliation": "MIT"
-      }
-    ],
-    "speaker": "Aram Harrow, MIT",
-    "affiliation": "MIT",
-    "series": "Princeton Quantum Colloquium",
-    "tags": [
-      "colloquium"
-    ],
-    "purposes": [
-      "engineering-newsletter"
-    ],
-    "rawCategories": [
-      "Princeton Quantum Colloquium"
-    ],
-    "unmappedTags": [],
-    "location": {
-      "name": "Bowen Hall",
-      "id": "",
-      "detail": ""
-    },
-    "urlRef": "https://quantum.princeton.edu/events/princeton-quantum-colloquium-trading-coherence-randomness-quantum-algorithms-aram-harrow-mit",
-    "content": "Title: Trading coherence for randomness in quantum algorithms Abstract: The power of quantum computers comes from coherent interference between exponentially many different paths. This can yield dramatic speedups but is also difficult to achieve. When can we replace expensive superpositions with cheap randomness? I will describe several strategies for this goal in the context of quantum computing and quantum communication. This will lead us to faster quantum and classical simulations of molecules, quantum optimization algorithms for large",
-    "rawEventDetails": "Details Event Description Title: Trading coherence for randomness in quantum algorithms Abstract: The power of quantum computers comes from coherent interference between exponentially many different paths. This can yield dramatic speedups but is also difficult to achieve. When can we replace expensive superpositions with cheap randomness? I will describe several strategies for this goal in the context of quantum computing and quantum communication. This will lead us to faster quantum and classical simulations of molecules, quantum optimization algorithms for large data sets, and a new understanding of how entanglement can aid with distributed quantum computing. A light lunch will be served in the Bowen Atrium at 11:45am.",
-    "rawExtractAbstract": "",
-    "rawExtractBio": "",
-    "cancelled": "",
-    "bannerImage": "",
-    "itemType": "advertisement",
-    "summaryRaw": "Princeton Quantum Colloquium: Trading coherence for randomness in quantum algorithms, Aram Harrow (MIT)",
-    "locationRaw": "Bowen Hall",
-    "mappingRules": [
-      "quantum:series-title-comma-person"
-    ],
-    "locationRule": "whole",
-    "summaryRest": "",
-    "titleSource": "ics",
-    "titleIsPlaceholder": false,
-    "mappingConflict": false
-  },
-  {
     "id": "orfe:ps_events:12716:delta:0",
     "guid": "ps_events:12716:delta:0",
     "sources": [
@@ -2350,6 +2294,64 @@
     "summaryRest": "",
     "titleSource": "fallback-speaker",
     "titleIsPlaceholder": true,
+    "mappingConflict": false
+  },
+  {
+    "id": "quantum:ps_events:4151:delta:0",
+    "guid": "ps_events:4151:delta:0",
+    "sources": [
+      "quantum"
+    ],
+    "platform": "princeton-site-builder",
+    "startsAt": "2026-12-02T20:00:00Z",
+    "endsAt": "2026-12-02T21:00:00Z",
+    "startTime": "2026-12-02T15:00:00",
+    "endTime": "2026-12-02T16:00:00",
+    "timezone": "America/New_York",
+    "title": "Unifying the Landscape of Logical Operations on qLDPC Codes",
+    "speakers": [
+      {
+        "name": "Rahul Sahay",
+        "affiliation": "Harvard University"
+      }
+    ],
+    "speaker": "Rahul Sahay, Harvard University",
+    "affiliation": "Harvard University",
+    "series": "Other Seminars",
+    "tags": [
+      "seminar"
+    ],
+    "purposes": [
+      "engineering-newsletter"
+    ],
+    "rawCategories": [
+      "Other Seminars"
+    ],
+    "unmappedTags": [
+      "Special Quantum Seminar"
+    ],
+    "location": {
+      "name": "Jadwin",
+      "id": "",
+      "detail": "A08"
+    },
+    "urlRef": "https://quantum.princeton.edu/events/special-quantum-seminar-unifying-landscape-logical-operations-qldpc-codes-rahul-sahay",
+    "content": "Title: Unifying the Landscape of Logical Operations on qLDPC Codes Abstract: Over the last several decades, our understanding of how to store quantum information---i.e. quantum memory---has enabled the design of error correcting codes with many robust logical qubits. How do we manipulate these qubits? In this talk, I will introduce a framework for logical computation that places logical Pauli, Clifford, and non-Clifford operations on the same footing. This brings the simple homological description of Pauli logicals to the patchwork",
+    "rawEventDetails": "Details Event Description Title: Unifying the Landscape of Logical Operations on qLDPC Codes Abstract: Over the last several decades, our understanding of how to store quantum information---i.e. quantum memory---has enabled the design of error correcting codes with many robust logical qubits. How do we manipulate these qubits? In this talk, I will introduce a framework for logical computation that places logical Pauli, Clifford, and non-Clifford operations on the same footing. This brings the simple homological description of Pauli logicals to the patchwork landscape of known logical Clifford and non-Clifford operations, providing a tool for the discovery of new logical gates. In particular, I will define the chain map hierarchy: a family of chain complexes whose homology classes encode logical unitary/measurement operations at any level of the Clifford hierarchy, precisely analogous to the chain complex description of Pauli logicals. Consequently, intuition for Pauli logicals can be leveraged to discover new logical operations on qLDPC codes. For instance, the familiar ability to deform Pauli logicals with stabilizers---i.e. boundaries of the chain complex---becomes a way to search for constant-depth unitary implementations of (non-)Clifford logical gates. This formalism encompasses and extends other constructions of logical gadgets (e.g. providing a universal parameterization of cup products on chain complexes) and enables the discovery of several new logical gates across levels of the Clifford hierarchy. Notably, it enables finding the first constant-depth unitary implementation of the Clifford group on the two logical qubits of the 2D toric code with ease!",
+    "rawExtractAbstract": "",
+    "rawExtractBio": "",
+    "cancelled": "",
+    "bannerImage": "",
+    "itemType": "advertisement",
+    "summaryRaw": "Special Quantum Seminar:   Unifying the Landscape of Logical Operations on qLDPC Codes, Rahul Sahay (Harvard University)",
+    "locationRaw": "Jadwin A08",
+    "mappingRules": [
+      "quantum:series-title-comma-person"
+    ],
+    "locationRule": "unambiguous_room",
+    "summaryRest": "",
+    "titleSource": "ics",
+    "titleIsPlaceholder": false,
     "mappingConflict": false
   },
   {
