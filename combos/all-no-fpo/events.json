@@ -8253,7 +8253,7 @@
     "startTime": "2026-12-04T12:00:00",
     "endTime": "2026-12-04T14:00:00",
     "timezone": "America/New_York",
-    "title": "A Quantum Group Meeting Talk by Ray Su, Yazdani Group",
+    "title": "Visualizing the breakdown of a 2D Fermi liquid into an amorphous electron solid",
     "speakers": [
       {
         "name": "Ray Su",
@@ -8278,23 +8278,23 @@
       "id": "",
       "detail": "J401"
     },
-    "urlRef": "https://quantum.princeton.edu/events/quantum-group-meeting-tbd-ray-su-yazdani-group",
-    "content": "Title: TBDAbstract: TBDLunch will be provided at 12:00 PM in EQuad J401.",
+    "urlRef": "https://quantum.princeton.edu/events/quantum-group-meeting-visualizing-breakdown-2d-fermi-liquid-amorphous-electron-solid-ray-su",
+    "content": "Title: Visualizing the breakdown of a 2D Fermi liquid into an amorphous electron solidAbstract: Electronic correlations are expected to play a key role in determining the ground state of a clean 2D electron system. At low densities, transport studies have long observed a metal-insulator transition at zero magnetic field, whose microscopic origins remain an open question. Here, I\u2019ll present scanning tunneling microscopy and spectroscopy measurements that image the electronic states across the Fermi-liquid-to-insulator transition in bilayer graphene.",
     "rawEventDetails": "Details Event Description Title: TBD Abstract: TBD Lunch will be provided at 12:00 PM in EQuad J401.",
     "rawExtractAbstract": "",
     "rawExtractBio": "",
     "cancelled": "",
     "bannerImage": "",
     "itemType": "advertisement",
-    "summaryRaw": "Quantum Group Meeting: TBD - Ray Su (Yazdani Group)",
+    "summaryRaw": "Quantum Group Meeting: Visualizing the breakdown of a 2D Fermi liquid into an amorphous electron solid - Ray Su (Yazdani Group)",
     "locationRaw": "EQuad J401",
     "mappingRules": [
       "quantum:series-title-dash-person"
     ],
     "locationRule": "unambiguous_room",
     "summaryRest": "",
-    "titleSource": "fallback-speaker",
-    "titleIsPlaceholder": true,
+    "titleSource": "ics",
+    "titleIsPlaceholder": false,
     "mappingConflict": false
   },
   {
