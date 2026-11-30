@@ -158,57 +158,6 @@
     "mappingConflict": false
   },
   {
-    "id": "cbe:ps_events:5311:delta:0",
-    "guid": "ps_events:5311:delta:0",
-    "sources": [
-      "cbe"
-    ],
-    "platform": "princeton-site-builder",
-    "startsAt": "2026-10-28T20:00:00Z",
-    "endsAt": "2026-10-28T21:00:00Z",
-    "startTime": "2026-10-28T16:00:00",
-    "endTime": "2026-10-28T17:00:00",
-    "timezone": "America/New_York",
-    "title": "Understanding, Simulating, and Designing Catalysts with Machine Learning",
-    "speakers": [],
-    "speaker": "",
-    "affiliation": "",
-    "series": "Departmental Seminar",
-    "tags": [
-      "seminar"
-    ],
-    "purposes": [
-      "engineering-newsletter"
-    ],
-    "rawCategories": [
-      "Departmental Seminar"
-    ],
-    "unmappedTags": [],
-    "location": {
-      "name": "SEAS-CBE",
-      "id": "",
-      "detail": "F204"
-    },
-    "urlRef": "https://cbe.princeton.edu/events/understanding-simulating-and-designing-catalysts-machine-learning",
-    "content": "Machine learning is transforming catalysis by enabling researchers not only to predict catalyst behavior but also to extract scientific understanding, model catalytic materials across previously inaccessible time and length scales, and increasingly accelerate scientific discovery. In this talk, I will present recent advances spanning interpretable machine learning for uncovering the physical origins of chemisorption, machine-learning-driven simulations of catalyst dynamics and the design of catalytic materials, and AI agents for accelerating reaction mechanism discovery. By integrating",
-    "rawEventDetails": "Speaker Bryan Goldsmith Affiliation University of Michigan Details Event Description Machine learning is transforming catalysis by enabling researchers not only to predict catalyst behavior but also to extract scientific understanding, model catalytic materials across previously inaccessible time and length scales, and increasingly accelerate scientific discovery. In this talk, I will present recent advances spanning interpretable machine learning for uncovering the physical origins of chemisorption, machine-learning-driven simulations of catalyst dynamics and the design of catalytic materials, and AI agents for accelerating reaction mechanism discovery. By integrating machine learning with electronic structure theory and atomistic simulations, these approaches reveal fundamental structure\u2013property relationships while accelerating catalyst development. Together, these studies illustrate how machine learning is evolving from a predictive tool into a framework for generating scientific insight and enabling the next generation of catalyst discovery.",
-    "rawExtractAbstract": "",
-    "rawExtractBio": "",
-    "cancelled": "",
-    "bannerImage": "",
-    "itemType": "advertisement",
-    "summaryRaw": "Understanding, Simulating, and Designing Catalysts with Machine Learning",
-    "locationRaw": "F204 SEAS-CBE",
-    "mappingRules": [
-      "cbe:summary-is-title"
-    ],
-    "locationRule": "unambiguous_room",
-    "summaryRest": "",
-    "titleSource": "ics",
-    "titleIsPlaceholder": false,
-    "mappingConflict": false
-  },
-  {
     "id": "nam:ps_events:891:delta:0",
     "guid": "ps_events:891:delta:0",
     "sources": [
