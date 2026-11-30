@@ -988,14 +988,12 @@
     "startTime": "2026-12-01T15:30:00",
     "endTime": "2026-12-01T16:30:00",
     "timezone": "America/New_York",
-    "title": "AI for Math Seminar Series",
+    "title": "Trust, but Verify: Checking What Lean Proofs Actually Prove",
     "speakers": [],
     "speaker": "",
     "affiliation": "",
     "series": "",
-    "tags": [
-      "listing"
-    ],
+    "tags": [],
     "purposes": [
       "engineering-newsletter"
     ],
@@ -1006,18 +1004,18 @@
       "id": "",
       "detail": "103"
     },
-    "urlRef": "https://ai.dais.princeton.edu/events/2026/ai-math-seminar-series-0",
-    "content": "Jaume de Dios, Postdoctoral Researcher, NYU",
+    "urlRef": "https://ai.dais.princeton.edu/events/2026/trust-verify-checking-what-lean-proofs-actually-prove",
+    "content": "Jaume de Dios, Postdoctoral Researcher, NYU Lean has surged in popularity over the past few months, and for good reason: it lets us state mathematical theorems, as well as theorems about the correctness of software, and have a computer verify their proofs. While extremely valuable, writing such proofs used to be prohibitively costly, but LLMs have reduced that cost by orders of magnitude. Yet a verified proof is only as trustworthy as the statement it proves, and checking that a formal statement says what we intend has traditionally required reading Lean fluently",
     "rawEventDetails": "Details Event Description Jaume de Dios, Postdoctoral Researcher, NYU",
     "rawExtractAbstract": "",
     "rawExtractBio": "",
     "cancelled": "",
     "bannerImage": "",
     "itemType": "advertisement",
-    "summaryRaw": "AI for Math Seminar Series",
+    "summaryRaw": "Trust, but Verify: Checking What Lean Proofs Actually Prove",
     "locationRaw": "Bendheim House 103",
     "mappingRules": [
-      "ai:series-listing"
+      "ai:title"
     ],
     "locationRule": "unambiguous_room",
     "summaryRest": "",
@@ -1183,14 +1181,17 @@
     "startTime": "2026-12-03T16:30:00",
     "endTime": "2026-12-03T17:30:00",
     "timezone": "America/New_York",
-    "title": "AI for Math Seminar Series",
-    "speakers": [],
-    "speaker": "",
+    "title": "A Talk by Super-intelligence at Rutgers",
+    "speakers": [
+      {
+        "name": "Super-intelligence at Rutgers",
+        "affiliation": ""
+      }
+    ],
+    "speaker": "Super-intelligence at Rutgers",
     "affiliation": "",
     "series": "",
-    "tags": [
-      "listing"
-    ],
+    "tags": [],
     "purposes": [
       "engineering-newsletter"
     ],
@@ -1201,23 +1202,23 @@
       "id": "",
       "detail": "103"
     },
-    "urlRef": "https://ai.dais.princeton.edu/events/2026/ai-math-seminar-series",
-    "content": "Mario Szegedy, Distinguished Professor of Computer Science Rutgers University",
+    "urlRef": "https://ai.dais.princeton.edu/events/2026/super-intelligence-rutgers",
+    "content": "Mario Szegedy, Distinguished Professor of Computer Science, Rutgers University Rutgers\u2019 mathematics and computer science departments are pursuing several initiatives in mathematical superintelligence, including work by Alex Kontorovich\u2019s group, DIMACS, my own group, and individual researchers. I offer a glimpse of how our institution is responding to the changing landscape of mathematics.",
     "rawEventDetails": "Details Event Description Mario Szegedy, Distinguished Professor of Computer Science Rutgers University",
     "rawExtractAbstract": "",
     "rawExtractBio": "",
     "cancelled": "",
     "bannerImage": "",
     "itemType": "advertisement",
-    "summaryRaw": "AI for Math Seminar Series",
+    "summaryRaw": "Super-intelligence at Rutgers",
     "locationRaw": "Bendheim House 103",
     "mappingRules": [
-      "ai:series-listing"
+      "ai:bare-person-name"
     ],
     "locationRule": "unambiguous_room",
     "summaryRest": "",
-    "titleSource": "ics",
-    "titleIsPlaceholder": false,
+    "titleSource": "fallback-speaker",
+    "titleIsPlaceholder": true,
     "mappingConflict": false
   },
   {
