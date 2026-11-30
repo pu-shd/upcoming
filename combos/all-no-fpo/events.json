@@ -1,64 +1,5 @@
 [
   {
-    "id": "citp:ps_events:4701:delta:0",
-    "guid": "ps_events:4701:delta:0",
-    "sources": [
-      "citp"
-    ],
-    "platform": "princeton-site-builder",
-    "startsAt": "2026-10-27T16:15:00Z",
-    "endsAt": "2026-10-27T17:15:00Z",
-    "startTime": "2026-10-27T12:15:00",
-    "endTime": "2026-10-27T13:15:00",
-    "timezone": "America/New_York",
-    "title": "Mathematical Communities in the Age of AI Generated Proof",
-    "speakers": [
-      {
-        "name": "Eamon Duede",
-        "affiliation": ""
-      }
-    ],
-    "speaker": "Eamon Duede",
-    "affiliation": "",
-    "series": "Artificial Intelligence,Data Science & Society",
-    "tags": [
-      "ai",
-      "data-science"
-    ],
-    "purposes": [
-      "engineering-newsletter",
-      "dais-newsletter"
-    ],
-    "rawCategories": [
-      "Artificial Intelligence",
-      "Data Science & Society"
-    ],
-    "unmappedTags": [],
-    "location": {
-      "name": "Sherrerd Hall",
-      "id": "",
-      "detail": "306"
-    },
-    "urlRef": "https://citp.princeton.edu/events/2026/eamon-duede-mathematical-communities-age-ai-generated-proof",
-    "content": "Video available here.OpenAI's recent announcement of an AI-generated resolution of a Millennium Prize problem has prompted comparisons with AI\u2019s defeat of humans in other domains, and with them the worry that mathematics, like chess and Go, is about to be \"solved.\u201d This talk argues that this narrative rests on two mistaken assumptions: that AI has genuinely solved a mathematical problem, and that mathematics is only about solving problems. Against the first, we distinguish logical proof, which formal verification can certify, from",
-    "rawEventDetails": "Details Event Description Video available here . OpenAI's recent announcement of an AI-generated resolution of a Millennium Prize problem has prompted comparisons with AI\u2019s defeat of humans in other domains, and with them the worry that mathematics, like chess and Go, is about to be \"solved.\u201d This talk argues that this narrative rests on two mistaken assumptions: that AI has genuinely solved a mathematical problem, and that mathematics is only about solving problems. Against the first, we distinguish logical proof, which formal verification can certify, from intelligible proof, which conveys understanding. AI can pull these apart, yielding certified answers that are not yet fruitful solutions. We present early empirical evidence that AI generated logical proofs erect formal mathematical edifices that are largely detached from those of the scholarly community, creating the possibility of wholly unintelligible and difficult or impossible to conceptually evaluate mathematical arguments. Against the second assumption, we argue that even genuine solutions would not exhaust mathematics. The discipline also aims at building concepts and theories, understanding, beauty, and sustaining a scholarly community. Rather than retreating to the view that mathematicians should simply \"keep playing,\" we reject the game framing altogether. The real question is not whether AI will defeat mathematicians, but which mathematical ends we want it to serve. Bio: Eamon Duede is assistant professor of philosophy at Purdue University with a joint appointment in the Data Science and Learning division at Argonne National Laboratory. He is an epistemologist of science whose theoretical work in the philosophy of science focuses on the epistemology of emerging technologies, principally artificial intelligence (AI). His empirical work investigates and evaluates roles and capabilities of AI in enhancing the effectiveness and scalability of innovative, data-driven, and algorithm-assisted operational frameworks for scientific discovery. Duede is also concerned with the dynamics of discovery across disciplines, geographic space, and time. Here, he uses the computational techniques of \u2018data science\u2019 to study the flow of knowledge and influence between communities of experts and other audiences, and studies how these can be catalyzed or stymied by institutional and technological factors. Prior to joining Purdue, Duede was a postdoctoral fellow at Harvard University, affiliated with the Harvard Business School AI Institute and the Embedded EthiCS program in the philosophy and computer science departments. He earned a joint Ph.D. in philosophy and conceptual and historical studies of science from the University of Chicago, where he was also an NSF-funded fellow at the Pritzker School of Molecular Engineering. Sponsorship of an event does not constitute institutional endorsement of external speakers or views presented.",
-    "rawExtractAbstract": "",
-    "rawExtractBio": "",
-    "cancelled": "",
-    "bannerImage": "",
-    "itemType": "advertisement",
-    "summaryRaw": "Eamon Duede - Mathematical Communities in the Age of AI Generated Proof",
-    "locationRaw": "Sherrerd Hall 306",
-    "mappingRules": [
-      "citp:speaker-dash-title"
-    ],
-    "locationRule": "unambiguous_room",
-    "summaryRest": "",
-    "titleSource": "ics",
-    "titleIsPlaceholder": false,
-    "mappingConflict": false
-  },
-  {
     "id": "orfe:ps_events:12716:delta:0",
     "guid": "ps_events:12716:delta:0",
     "sources": [
@@ -453,60 +394,6 @@
     "locationRaw": "Robertson 001",
     "mappingRules": [
       "cee:summary-is-title"
-    ],
-    "locationRule": "unambiguous_room",
-    "summaryRest": "",
-    "titleSource": "ics",
-    "titleIsPlaceholder": false,
-    "mappingConflict": false
-  },
-  {
-    "id": "citp:ps_events:5261:delta:6",
-    "guid": "ps_events:5261:delta:6",
-    "sources": [
-      "citp"
-    ],
-    "platform": "princeton-site-builder",
-    "startsAt": "2026-10-29T19:00:00Z",
-    "endsAt": "2026-10-29T20:00:00Z",
-    "startTime": "2026-10-29T15:00:00",
-    "endTime": "2026-10-29T16:00:00",
-    "timezone": "America/New_York",
-    "title": "Bias in AI Reading Group",
-    "speakers": [],
-    "speaker": "",
-    "affiliation": "",
-    "series": "Artificial Intelligence,Data Science & Society",
-    "tags": [
-      "ai",
-      "data-science"
-    ],
-    "purposes": [
-      "engineering-newsletter",
-      "dais-newsletter"
-    ],
-    "rawCategories": [
-      "Artificial Intelligence",
-      "Data Science & Society"
-    ],
-    "unmappedTags": [],
-    "location": {
-      "name": "Sherrerd Hall",
-      "id": "",
-      "detail": "008"
-    },
-    "urlRef": "https://citp.princeton.edu/events/2026/bias-ai-reading-group-0",
-    "content": "This reading group focuses on justice, bias and fairness concerns in AI from a wide range of disciplinary perspectives\u2014including CS, law, philosophy, and STS. The group is open to anyone interested, regardless of whether bias/fairness is your primary research focus. For an example of the kinds of topics we have discussed in the past, check out our reading list from",
-    "rawEventDetails": "Details Event Description This reading group focuses on justice, bias and fairness concerns in AI from a wide range of disciplinary perspectives\u2014including CS, law, philosophy, and STS. The group is open to anyone interested, regardless of whether bias/fairness is your primary research focus. For an example of the kinds of topics we have discussed in the past, check out our reading list from the previous three semesters. Here are all the details for this semester of planned meeting dates. Sessions take a variety of formats, including book club discussions, presentations of work in progress/recent work by members, presentations of papers in the research area or series of papers on a theme, and guest speakers. If you have any questions, feel free to reach out to Patty Liu ( [email protected] ) or Kara Schechtman ( [email protected] ). Sign up for our mailing list to get regular updates.",
-    "rawExtractAbstract": "",
-    "rawExtractBio": "",
-    "cancelled": "",
-    "bannerImage": "",
-    "itemType": "advertisement",
-    "summaryRaw": "Bias in AI Reading Group",
-    "locationRaw": "Sherrerd Hall 008",
-    "mappingRules": [
-      "citp:title"
     ],
     "locationRule": "unambiguous_room",
     "summaryRest": "",
@@ -9589,7 +9476,7 @@
     "startTime": "2027-01-26T12:15:00",
     "endTime": "2027-01-26T13:15:00",
     "timezone": "America/New_York",
-    "title": "A Talk by Seyi Olojo",
+    "title": "Who Decides What Counts in African Language Technologies?",
     "speakers": [
       {
         "name": "Seyi Olojo",
@@ -9611,23 +9498,23 @@
       "id": "",
       "detail": "306"
     },
-    "urlRef": "https://citp.princeton.edu/events/2027/seyi-olojo",
-    "content": "Talk information: TBABio:Seyi Olojo is a critical information studies scholar who studies epistemic cultures in computing. Her work situates natural language processing as a sociotechnical practice that mediates hierarchies of power within a global political economy of AI. Olojo\u2019s dissertation investigated the politics of digitizing and mechanizing African languages, where African language communities hold visions for language revitalization and cultural preservation. Her research has been published in Information, Communication & Society; Frontiers",
+    "urlRef": "https://citp.princeton.edu/events/2027/seyi-olojo-who-decides-what-counts-african-language-technologies",
+    "content": "Considering the political history of language as a technology of colonialism, today African language experts seek reparative approaches for indigenous language preservation. In parallel, language technologies are positioned as conduits of cultural representation. As two different expert communities both consider the role of language technologies in the repair of their collective cultural identities, frictions in what constitutes authentic representation arise. Through a combination of qualitative and critical theoretical approaches, Olojo situates language technology development for",
     "rawEventDetails": "Details Event Description Talk information: TBA Bio: Seyi Olojo is a critical information studies scholar who studies epistemic cultures in computing. Her work situates natural language processing as a sociotechnical practice that mediates hierarchies of power within a global political economy of AI. Olojo\u2019s dissertation investigated the politics of digitizing and mechanizing African languages, where African language communities hold visions for language revitalization and cultural preservation. Her research has been published in Information, Communication & Society; Frontiers of Psychology; the ACM Conferences on Computer-Supported Cooperative Work & Social Computing (CSCW); Fairness, Accountability, and Transparency (FAccT); and Equity and Access in Algorithms, Mechanisms, and Optimization (EAAMO). She received her Ph.D. from the School of Information at the University of California, Berkeley and her research has been supported by the National Science Foundation, the Eugene Cota-Robles Fellowship, the US Fulbright Program, and the Weizenbaum Institute for the Networked Society. If you need an accommodation for a disability please contact Jean Butcher at [email protected] . Sponsorship of an event does not constitute institutional endorsement of external speakers or views presented.",
     "rawExtractAbstract": "",
     "rawExtractBio": "",
     "cancelled": "",
     "bannerImage": "",
     "itemType": "advertisement",
-    "summaryRaw": "Seyi Olojo",
+    "summaryRaw": "Seyi Olojo - Who Decides What Counts in African Language Technologies?",
     "locationRaw": "Sherrerd Hall 306",
     "mappingRules": [
-      "citp:bare-person-name"
+      "citp:speaker-dash-title"
     ],
     "locationRule": "unambiguous_room",
     "summaryRest": "",
-    "titleSource": "fallback-speaker",
-    "titleIsPlaceholder": true,
+    "titleSource": "ics",
+    "titleIsPlaceholder": false,
     "mappingConflict": false
   },
   {
