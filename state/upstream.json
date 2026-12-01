@@ -1,6 +1,6 @@
 {
   "note": "Internal bookkeeping, not a published contract. Cache validators for conditional requests, and when each source's event pages were last scraped. See status.json for feed health.",
-  "generatedAt": "2026-12-01T19:44:02Z",
+  "generatedAt": "2026-12-01T20:03:01Z",
   "sources": {
     "ai": {
       "etag": "\"1796047327\"",
@@ -8,8 +8,8 @@
       "lastEnrichedAt": "2026-12-01T12:04:30Z"
     },
     "bioengineering": {
-      "etag": "\"1796154240\"",
-      "lastModified": "Tue, 01 Dec 2026 19:44:00 GMT",
+      "etag": "\"1796155380\"",
+      "lastModified": "Tue, 01 Dec 2026 20:03:00 GMT",
       "lastEnrichedAt": "2026-12-01T12:04:30Z"
     },
     "cbe": {
@@ -23,8 +23,8 @@
       "lastEnrichedAt": "2026-12-01T12:04:30Z"
     },
     "citp": {
-      "etag": "\"1796154237\"",
-      "lastModified": "Tue, 01 Dec 2026 19:43:57 GMT",
+      "etag": "\"1796155379\"",
+      "lastModified": "Tue, 01 Dec 2026 20:02:59 GMT",
       "lastEnrichedAt": "2026-12-01T18:49:27Z"
     },
     "dais": {
