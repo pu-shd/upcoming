@@ -524,7 +524,7 @@
     "startTime": "2026-12-07T12:15:00",
     "endTime": "2026-12-07T13:15:00",
     "timezone": "America/New_York",
-    "title": "An S. S. Wilks Memorial Seminar in Statistics Talk by Guang Cheng, University of California Los Angeles",
+    "title": "Three Probability Conjectures Proved via Human\u2013AI Collaboration",
     "speakers": [
       {
         "name": "Guang Cheng",
@@ -552,7 +552,7 @@
     },
     "urlRef": "https://orfe.princeton.edu/events/2026/guang-cheng-university-california-los-angeles",
     "content": "Abstract: Concentration inequalities can have a broader impact on finite-sample statistical inference when their bounds are sharp enough to be practically meaningful. In this talk\\, I present proofs of three well-known conjectures: the Berry\u2013Esseen constant conjecture\\, the Spielman\u2013Teng conjecture\\, and the two-sample Dvoretzky\u2013Kiefer\u2013Wolfowitz conjecture. These proofs were developed through a human\u2013AI collaboration in which human researchers provide the statistical motivation\\, formulate the problems\\, and more importantly develop a unified proof strategy\\, while AI checks the",
-    "rawEventDetails": "Event Category S. S. Wilks Memorial Seminar in Statistics",
+    "rawEventDetails": "Details Event Description Abstract: Concentration inequalities can have a broader impact on finite-sample statistical inference when their bounds are sharp enough to be practically meaningful. In this talk, I present proofs of three well-known conjectures: the Berry\u2013Esseen constant conjecture, the Spielman\u2013Teng conjecture, and the two-sample Dvoretzky\u2013Kiefer\u2013Wolfowitz conjecture. These proofs were developed through a human\u2013AI collaboration in which human researchers provide the statistical motivation, formulate the problems, and more importantly develop a unified proof strategy, while AI checks the arguments and carries out the intricate calculations required for each proof. This is joint work with Hengzhi He, a PhD student at UCLA. Event Category S. S. Wilks Memorial Seminar in Statistics",
     "rawExtractAbstract": "",
     "rawExtractBio": "",
     "cancelled": "",
@@ -565,8 +565,8 @@
     ],
     "locationRule": "detail_dash_name",
     "summaryRest": "",
-    "titleSource": "fallback-speaker",
-    "titleIsPlaceholder": true,
+    "titleSource": "enriched",
+    "titleIsPlaceholder": false,
     "mappingConflict": false
   }
 ]

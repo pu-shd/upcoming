@@ -6148,58 +6148,6 @@
     "mappingConflict": false
   },
   {
-    "id": "cs:https://www.cs.princeton.edu/events/aias-distinguished-lecture-series-cryptographers-perspective-machine-learning-safety",
-    "guid": "https://www.cs.princeton.edu/events/aias-distinguished-lecture-series-cryptographers-perspective-machine-learning-safety",
-    "sources": [
-      "cs"
-    ],
-    "platform": "drupal-events-rss",
-    "startsAt": "2026-11-30T18:00:00Z",
-    "endsAt": "2026-11-30T19:00:00Z",
-    "startTime": "2026-11-30T13:00:00",
-    "endTime": "2026-11-30T14:00:00",
-    "timezone": "America/New_York",
-    "title": "AIAS Distinguished Lecture Series - A Cryptographer\u2019s Perspective on Machine Learning Safety Challenges",
-    "speakers": [
-      {
-        "name": "Shafi Goldwasser",
-        "affiliation": "MIT"
-      }
-    ],
-    "speaker": "Shafi Goldwasser, MIT",
-    "affiliation": "MIT",
-    "series": "Princeton AI Alignment + Safety",
-    "tags": [],
-    "purposes": [
-      "engineering-newsletter"
-    ],
-    "rawCategories": [],
-    "unmappedTags": [],
-    "location": {
-      "name": "Friend Center",
-      "id": "",
-      "detail": "101"
-    },
-    "urlRef": "https://www.cs.princeton.edu/events/aias-distinguished-lecture-series-cryptographers-perspective-machine-learning-safety",
-    "content": "",
-    "rawEventDetails": "",
-    "rawExtractAbstract": "",
-    "rawExtractBio": "",
-    "cancelled": "",
-    "bannerImage": "",
-    "itemType": "advertisement",
-    "summaryRaw": "AIAS Distinguished Lecture Series - A Cryptographer\u2019s Perspective on Machine Learning Safety Challenges",
-    "locationRaw": "Friend Center 101",
-    "mappingRules": [
-      "cs:summary-is-title"
-    ],
-    "locationRule": "unambiguous_room",
-    "summaryRest": "",
-    "titleSource": "ics",
-    "titleIsPlaceholder": false,
-    "mappingConflict": false
-  },
-  {
     "id": "dais:ps_events:4881:delta:0",
     "guid": "ps_events:4881:delta:0",
     "sources": [
@@ -8203,7 +8151,7 @@
     "startTime": "2026-12-07T12:15:00",
     "endTime": "2026-12-07T13:15:00",
     "timezone": "America/New_York",
-    "title": "An S. S. Wilks Memorial Seminar in Statistics Talk by Guang Cheng, University of California Los Angeles",
+    "title": "Three Probability Conjectures Proved via Human\u2013AI Collaboration",
     "speakers": [
       {
         "name": "Guang Cheng",
@@ -8231,7 +8179,7 @@
     },
     "urlRef": "https://orfe.princeton.edu/events/2026/guang-cheng-university-california-los-angeles",
     "content": "Abstract: Concentration inequalities can have a broader impact on finite-sample statistical inference when their bounds are sharp enough to be practically meaningful. In this talk, I present proofs of three well-known conjectures: the Berry\u2013Esseen constant conjecture, the Spielman\u2013Teng conjecture, and the two-sample Dvoretzky\u2013Kiefer\u2013Wolfowitz conjecture. These proofs were developed through a human\u2013AI collaboration in which human researchers provide the statistical motivation, formulate the problems, and more importantly develop a unified proof strategy, while AI checks the",
-    "rawEventDetails": "Event Category S. S. Wilks Memorial Seminar in Statistics",
+    "rawEventDetails": "Details Event Description Abstract: Concentration inequalities can have a broader impact on finite-sample statistical inference when their bounds are sharp enough to be practically meaningful. In this talk, I present proofs of three well-known conjectures: the Berry\u2013Esseen constant conjecture, the Spielman\u2013Teng conjecture, and the two-sample Dvoretzky\u2013Kiefer\u2013Wolfowitz conjecture. These proofs were developed through a human\u2013AI collaboration in which human researchers provide the statistical motivation, formulate the problems, and more importantly develop a unified proof strategy, while AI checks the arguments and carries out the intricate calculations required for each proof. This is joint work with Hengzhi He, a PhD student at UCLA. Event Category S. S. Wilks Memorial Seminar in Statistics",
     "rawExtractAbstract": "",
     "rawExtractBio": "",
     "cancelled": "",
@@ -8244,8 +8192,8 @@
     ],
     "locationRule": "detail_dash_name",
     "summaryRest": "",
-    "titleSource": "fallback-speaker",
-    "titleIsPlaceholder": true,
+    "titleSource": "enriched",
+    "titleIsPlaceholder": false,
     "mappingConflict": false
   },
   {
