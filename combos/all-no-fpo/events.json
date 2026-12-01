@@ -7205,6 +7205,54 @@
     "mappingConflict": false
   },
   {
+    "id": "dais:ps_events:4901:delta:0",
+    "guid": "ps_events:4901:delta:0",
+    "sources": [
+      "dais"
+    ],
+    "platform": "princeton-site-builder",
+    "startsAt": "2026-12-03T18:20:00Z",
+    "endsAt": "2026-12-03T19:40:00Z",
+    "startTime": "2026-12-03T13:20:00",
+    "endTime": "2026-12-03T14:40:00",
+    "timezone": "America/New_York",
+    "title": "AI for Global Good Demo Day",
+    "speakers": [],
+    "speaker": "",
+    "affiliation": "",
+    "series": "",
+    "tags": [],
+    "purposes": [
+      "engineering-newsletter",
+      "dais-newsletter"
+    ],
+    "rawCategories": [],
+    "unmappedTags": [],
+    "location": {
+      "name": "Briger Hall Auditorium",
+      "id": "",
+      "detail": ""
+    },
+    "urlRef": "https://dais.princeton.edu/events/2026/ai-global-good-demo-day",
+    "content": "",
+    "rawEventDetails": "",
+    "rawExtractAbstract": "",
+    "rawExtractBio": "",
+    "cancelled": "",
+    "bannerImage": "",
+    "itemType": "advertisement",
+    "summaryRaw": "AI for Global Good Demo Day",
+    "locationRaw": "Briger Hall Auditorium",
+    "mappingRules": [
+      "dais:summary-is-title"
+    ],
+    "locationRule": "whole",
+    "summaryRest": "",
+    "titleSource": "ics",
+    "titleIsPlaceholder": false,
+    "mappingConflict": false
+  },
+  {
     "id": "ai:ps_events:4216:delta:4",
     "guid": "ps_events:4216:delta:4",
     "sources": [
@@ -7659,6 +7707,54 @@
       "nam:title"
     ],
     "locationRule": "comma_room",
+    "summaryRest": "",
+    "titleSource": "ics",
+    "titleIsPlaceholder": false,
+    "mappingConflict": false
+  },
+  {
+    "id": "dais:ps_events:4896:delta:0",
+    "guid": "ps_events:4896:delta:0",
+    "sources": [
+      "dais"
+    ],
+    "platform": "princeton-site-builder",
+    "startsAt": "2026-12-04T16:00:00Z",
+    "endsAt": "2026-12-04T17:00:00Z",
+    "startTime": "2026-12-04T11:00:00",
+    "endTime": "2026-12-04T12:00:00",
+    "timezone": "America/New_York",
+    "title": "Making Robots Learn Smarter, Not Harder: Aligning Interaction and Uncertainty for Targeted Data Collection",
+    "speakers": [],
+    "speaker": "",
+    "affiliation": "",
+    "series": "",
+    "tags": [],
+    "purposes": [
+      "engineering-newsletter",
+      "dais-newsletter"
+    ],
+    "rawCategories": [],
+    "unmappedTags": [],
+    "location": {
+      "name": "CS",
+      "id": "",
+      "detail": "105"
+    },
+    "urlRef": "https://dais.princeton.edu/events/2026/making-robots-learn-smarter-not-harder-aligning-interaction-and-uncertainty-targeted",
+    "content": "",
+    "rawEventDetails": "Speaker Tesca Fitzgerald Affiliation Yale University Details Event Description Abstract: As our expectations for robots' adaptive capacities grow, it will be increasingly important for them to reason about the novel objects, tasks, and interactions inherent to everyday life. Recent advances in foundation models have produced impressive general-purpose models for robots, but they still need extensive fine-tuning to behave reasonably in novel environments. I argue that we can develop more capable and robust robots by assuming they will inevitably encounter situations that they are initially unprepared to address. My work enables a robot to address these novel situations by learning from a human teacher\u2019s domain knowledge of the task, such as the contextual use of an object or tool. Meeting this challenge requires robots to be flexible not only to novelty, but to different forms of novelty and their varying effects on the robot\u2019s task completion. In this talk, I will focus on (1) the implications of novelty, and its various causes, on the robot\u2019s learning goals, (2) methods for structuring its interaction with the human teacher in order to meet those learning goals, and (3) modeling and learning from interaction-derived training data to address novelty. Bio: Dr. Tesca Fitzgerald is an Assistant Professor in the Department of Computer Science at Yale University. Her research is centered around interactive robot learning, with the aim of developing robots that are adaptive, robust, and collaborative when faced with novel situations. Before joining Yale, Dr. Fitzgerald was a Postdoctoral Fellow at Carnegie Mellon University, received her PhD in Computer Science at Georgia Tech, and completed her B.Sc at Portland State University. She is an NSF Graduate Research Fellow (2014), Microsoft Graduate Women Scholar (2014), and IBM Ph.D. Fellow (2017).",
+    "rawExtractAbstract": "",
+    "rawExtractBio": "",
+    "cancelled": "",
+    "bannerImage": "",
+    "itemType": "advertisement",
+    "summaryRaw": "Making Robots Learn Smarter, Not Harder: Aligning Interaction and Uncertainty for Targeted Data Collection",
+    "locationRaw": "CS 105",
+    "mappingRules": [
+      "dais:summary-is-title"
+    ],
+    "locationRule": "unambiguous_room",
     "summaryRest": "",
     "titleSource": "ics",
     "titleIsPlaceholder": false,
@@ -8193,6 +8289,54 @@
     "locationRule": "detail_dash_name",
     "summaryRest": "",
     "titleSource": "enriched",
+    "titleIsPlaceholder": false,
+    "mappingConflict": false
+  },
+  {
+    "id": "dais:ps_events:4891:delta:0",
+    "guid": "ps_events:4891:delta:0",
+    "sources": [
+      "dais"
+    ],
+    "platform": "princeton-site-builder",
+    "startsAt": "2026-12-08T17:00:00Z",
+    "endsAt": "2026-12-08T19:30:00Z",
+    "startTime": "2026-12-08T12:00:00",
+    "endTime": "2026-12-08T14:30:00",
+    "timezone": "America/New_York",
+    "title": "AI Exploration Lab",
+    "speakers": [],
+    "speaker": "",
+    "affiliation": "",
+    "series": "",
+    "tags": [],
+    "purposes": [
+      "engineering-newsletter",
+      "dais-newsletter"
+    ],
+    "rawCategories": [],
+    "unmappedTags": [],
+    "location": {
+      "name": "Friend Center, Convocation Room",
+      "id": "",
+      "detail": ""
+    },
+    "urlRef": "https://dais.princeton.edu/events/2026/ai-exploration-lab",
+    "content": "",
+    "rawEventDetails": "",
+    "rawExtractAbstract": "",
+    "rawExtractBio": "",
+    "cancelled": "",
+    "bannerImage": "",
+    "itemType": "advertisement",
+    "summaryRaw": "AI Exploration Lab",
+    "locationRaw": "Friend Center, Convocation Room",
+    "mappingRules": [
+      "dais:summary-is-title"
+    ],
+    "locationRule": "whole",
+    "summaryRest": "",
+    "titleSource": "ics",
     "titleIsPlaceholder": false,
     "mappingConflict": false
   },
