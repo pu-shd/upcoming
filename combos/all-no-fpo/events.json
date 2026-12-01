@@ -1,62 +1,5 @@
 [
   {
-    "id": "orfe:ps_events:12716:delta:0",
-    "guid": "ps_events:12716:delta:0",
-    "sources": [
-      "orfe"
-    ],
-    "platform": "princeton-site-builder",
-    "startsAt": "2026-10-27T20:30:00Z",
-    "endsAt": "2026-10-27T21:30:00Z",
-    "startTime": "2026-10-27T16:30:00",
-    "endTime": "2026-10-27T17:30:00",
-    "timezone": "America/New_York",
-    "title": "The Computer in the Sky | Theoretically Speaking",
-    "speakers": [
-      {
-        "name": "Tim Roughgarden",
-        "affiliation": "Institute for Advanced Study"
-      }
-    ],
-    "speaker": "Tim Roughgarden, Institute for Advanced Study",
-    "affiliation": "Institute for Advanced Study",
-    "series": "ORFE Department Colloquia",
-    "tags": [
-      "colloquium"
-    ],
-    "purposes": [
-      "engineering-newsletter",
-      "dais-newsletter"
-    ],
-    "rawCategories": [
-      "ORFE Department Colloquia"
-    ],
-    "unmappedTags": [],
-    "location": {
-      "name": "Sherrerd Hall",
-      "id": "",
-      "detail": "101"
-    },
-    "urlRef": "https://orfe.princeton.edu/events/2026/tim-roughgarden-institute-advanced-study",
-    "content": "Abstract: Turing-complete blockchain protocols such as Ethereum approximate the idealized abstraction of a shared \u201ccomputer in the sky\u201d by augmenting the traditional internet with persistent-state and processing capabilities.This technology can, among other things, enable stronger notions of ownership of digital possessions than we have ever had before. Building the computer in the sky is hard (and scientifically fascinating), and requires the synthesis of multiple disciplines, both within computer science (distributed computing, cryptography, algorithmic game",
-    "rawEventDetails": "Details Event Description Abstract: Turing-complete blockchain protocols such as Ethereum approximate the idealized abstraction of a shared \u201ccomputer in the sky\u201d by augmenting the traditional internet with persistent-state and processing capabilities. This technology can, among other things, enable stronger notions of ownership of digital possessions than we have ever had before. Building the computer in the sky is hard (and scientifically fascinating), and requires the synthesis of multiple disciplines, both within computer science (distributed computing, cryptography, algorithmic game theory) and beyond (mechanism design, macroeconomics, finance, political science). This talk will survey some of Tim Roughgarden\u2019s work in the area and the practical impact it has had. Bio: Tim Roughgarden is a Professor in the School of Mathematics at the Institute for Advanced Study, on leave from the Department of Computer Science at Columbia University. He is also the Founding Head of Research at a16z crypto. Prior to joining Columbia, he spent 15 years on the computer science faculty at Stanford, following a PhD at Cornell and a postdoc at UC Berkeley. He works on the boundary of computer science and economics, and on the design, analysis, applications, and limitations of algorithms. Event Category ORFE Department Colloquia",
-    "rawExtractAbstract": "",
-    "rawExtractBio": "",
-    "cancelled": "",
-    "bannerImage": "",
-    "itemType": "advertisement",
-    "summaryRaw": "Tim Roughgarden, Institute for Advanced Study",
-    "locationRaw": "101 - Sherrerd Hall",
-    "mappingRules": [
-      "orfe:summary-is-speaker"
-    ],
-    "locationRule": "detail_dash_name",
-    "summaryRest": "",
-    "titleSource": "enriched",
-    "titleIsPlaceholder": false,
-    "mappingConflict": false
-  },
-  {
     "id": "materials:ps_events:4166:delta:0",
     "guid": "ps_events:4166:delta:0",
     "sources": [
@@ -505,58 +448,6 @@
     "mappingConflict": false
   },
   {
-    "id": "dais:ps_events:4726:delta:0",
-    "guid": "ps_events:4726:delta:0",
-    "sources": [
-      "dais"
-    ],
-    "platform": "princeton-site-builder",
-    "startsAt": "2026-10-30T14:30:00Z",
-    "endsAt": "2026-10-30T16:00:00Z",
-    "startTime": "2026-10-30T10:30:00",
-    "endTime": "2026-10-30T12:00:00",
-    "timezone": "America/New_York",
-    "title": "Do Neural Networks Have World Models?",
-    "speakers": [],
-    "speaker": "",
-    "affiliation": "",
-    "series": "Natural and Artificial Minds",
-    "tags": [
-      "ai"
-    ],
-    "purposes": [
-      "engineering-newsletter",
-      "dais-newsletter"
-    ],
-    "rawCategories": [
-      "Natural and Artificial Minds"
-    ],
-    "unmappedTags": [],
-    "location": {
-      "name": "Bendheim House",
-      "id": "",
-      "detail": "103"
-    },
-    "urlRef": "https://dais.princeton.edu/events/2026/do-neural-networks-have-world-models-0",
-    "content": "It is often claimed that neural networks construct models of the world (\u201cworld models\u201d) and don\u2019t merely exploit heuristics. In this sense, they are said to understand their tasks. But it isn\u2019t always clear what having a world model amounts to, or what should count as evidence for or against. This talk has two parts. First, drawing on joint work with Rapha\u00ebl Milli\u00e8re, Professor Morrison proposes a minimal notion of a world model: a single, unified representation of a task that preserves its structural relations. He explains how this notion sits within a hierarchy of stronger ones, and argue",
-    "rawEventDetails": "Details Event Description It is often claimed that neural networks construct models of the world (\u201cworld models\u201d) and don\u2019t merely exploit heuristics. In this sense, they are said to understand their tasks. But it isn\u2019t always clear what having a world model amounts to, or what should count as evidence for or against. This talk has two parts. First, drawing on joint work with Rapha\u00ebl Milli\u00e8re, Professor Morrison proposes a minimal notion of a world model: a single, unified representation of a task that preserves its structural relations. He explains how this notion sits within a hierarchy of stronger ones, and argue that many disputes about world models are merely verbal. Second, drawing on joint work with collaborators at Columbia and NYU, he applies this framework to the standard example: Othello-GPT, a transformer trained to predict legal moves in Othello. He argues that the evidence is ambiguous once we adopt the right baselines (networks that plausibly use only heuristics) and the right metrics (which attend to patterns of error and the probabilities assigned to unchosen moves). He then introduces another kind of evidence that favors the heuristic interpretation: how quickly the network learns variants of Othello that extend rather than scramble the board\u2019s geometry. He ends by drawing general lessons for attributing world models to neural networks, and by describing similar approaches for attributing algorithms and probabilistic",
-    "rawExtractAbstract": "",
-    "rawExtractBio": "",
-    "cancelled": "",
-    "bannerImage": "",
-    "itemType": "advertisement",
-    "summaryRaw": "Do Neural Networks Have World Models?",
-    "locationRaw": "Bendheim House 103",
-    "mappingRules": [
-      "dais:summary-is-title"
-    ],
-    "locationRule": "unambiguous_room",
-    "summaryRest": "",
-    "titleSource": "ics",
-    "titleIsPlaceholder": false,
-    "mappingConflict": false
-  },
-  {
     "id": "nam:ps_events:836:delta:0",
     "guid": "ps_events:836:delta:0",
     "sources": [
@@ -596,54 +487,6 @@
     "locationRaw": "Bendheim 103",
     "mappingRules": [
       "nam:title"
-    ],
-    "locationRule": "unambiguous_room",
-    "summaryRest": "",
-    "titleSource": "ics",
-    "titleIsPlaceholder": false,
-    "mappingConflict": false
-  },
-  {
-    "id": "dais:ps_events:4716:delta:0",
-    "guid": "ps_events:4716:delta:0",
-    "sources": [
-      "dais"
-    ],
-    "platform": "princeton-site-builder",
-    "startsAt": "2026-10-30T15:00:00Z",
-    "endsAt": "2026-10-30T16:00:00Z",
-    "startTime": "2026-10-30T11:00:00",
-    "endTime": "2026-10-30T12:00:00",
-    "timezone": "America/New_York",
-    "title": "Trust, Sensing, and Learning for Provable Multi-Robot Performance",
-    "speakers": [],
-    "speaker": "",
-    "affiliation": "",
-    "series": "",
-    "tags": [],
-    "purposes": [
-      "engineering-newsletter",
-      "dais-newsletter"
-    ],
-    "rawCategories": [],
-    "unmappedTags": [],
-    "location": {
-      "name": "CS",
-      "id": "",
-      "detail": "105"
-    },
-    "urlRef": "https://dais.princeton.edu/events/2026/trust-sensing-and-learning-provable-multi-robot-performance",
-    "content": "",
-    "rawEventDetails": "Speaker Stephanie Gil Affiliation Harvard University Details Event Description Abstract Multi-robot systems are physically embodied networks \u2014 they sense, move, and communicate through the physical world. The bar for safe decision-making rises as these systems enter safety-critical, real-world settings where they must perform well under uncertainty. Our work shows that physicality is a resource against the two kinds of uncertainty they face: intentional (or adversarial), where data is manipulated by malicious agents, and natural, where aspects of the environment are simply unknown. Most of this talk concerns intentional uncertainty. Here, one way to exploit physicality is by using communication as a sensor. Because the signals robots exchange are difficult to forge, they carry evidence that can be cross-validated to yield a quantifiable likelihood that an agent's data is trustworthy. This is the foundation of cy-trust, in which stochastic observations of trust model an agent's trustworthiness probabilistically from physical rather than cryptographic evidence. Each neighbor's contribution is then weighted by its trust value. Under this framework, we show that consensus, distributed optimization, and other core coordination tasks admit almost-sure convergence with bounded deviation from their nominal performance, even when malicious agents exceed half of a node's connectivity, past the classical Byzantine bound. We support this finding with both theory and hardware experiments under adversarial attack. Against natural uncertainty, we show that real-time sensing can be folded into rollout-based reinforcement learning, where the same machinery reweights futures rather than neighbors. We apply this idea to routing a fleet of robots to stochastically appearing demand and, with Project CETI, to the first autonomous robotic rendezvous with sperm whales at sea. Finally, we preview some of our future work combining trust with long-horizon sequential decision-making, targeting planning that stays provably resilient when the data informing the plan may itself be corrupted. Biography Stephanie Gil is the John L. Loeb Associate Professor of Engineering and Applied Sciences at Harvard University and an Associate Faculty member of the Kempner Institute. Her research focuses on trust and coordination in multi-robot systems, at the intersection of robotics, communication, and learning. Her contributions have been recognized through the DARPA Young Faculty Award (2024), the Office of Naval Research Young Investigator Award (2021), and the National Science Foundation CAREER Award (2019). She was named a 2020 Sloan Research Fellow for her work at the intersection of robotics and communication. She earned her Ph.D. at CSAIL at MIT, specializing in multi-robot coordination and control, and her B.S. at Cornell University.",
-    "rawExtractAbstract": "",
-    "rawExtractBio": "",
-    "cancelled": "",
-    "bannerImage": "",
-    "itemType": "advertisement",
-    "summaryRaw": "Trust, Sensing, and Learning for Provable Multi-Robot Performance",
-    "locationRaw": "CS 105",
-    "mappingRules": [
-      "dais:summary-is-title"
     ],
     "locationRule": "unambiguous_room",
     "summaryRest": "",
@@ -751,54 +594,6 @@
     "mappingConflict": false
   },
   {
-    "id": "dais:ps_events:4761:delta:0",
-    "guid": "ps_events:4761:delta:0",
-    "sources": [
-      "dais"
-    ],
-    "platform": "princeton-site-builder",
-    "startsAt": "2026-10-30T16:00:00Z",
-    "endsAt": "2026-10-30T17:00:00Z",
-    "startTime": "2026-10-30T12:00:00",
-    "endTime": "2026-10-30T13:00:00",
-    "timezone": "America/New_York",
-    "title": "Efficient Retrieval of Influential LLM Training Examples",
-    "speakers": [],
-    "speaker": "",
-    "affiliation": "",
-    "series": "",
-    "tags": [],
-    "purposes": [
-      "engineering-newsletter",
-      "dais-newsletter"
-    ],
-    "rawCategories": [],
-    "unmappedTags": [],
-    "location": {
-      "name": "Sherrerd Hall",
-      "id": "",
-      "detail": "101"
-    },
-    "urlRef": "https://dais.princeton.edu/events/2026/efficient-retrieval-influential-llm-training-examples",
-    "content": "Abstract: Attributing LLM outputs to the training examples that causally influence their behavior can give us visibility into LLMs\u2019 opaque reasoning and help us understand subtle persona changes such as emergent misaligment. Unfortunately, finding training data attribution algorithms which are both accurate and scalable has remained an elusive goal. I argue for separately studying an Estimation Problem (accurately estimating the causal effect of a training example) and a Retrieval Problem (efficiently finding the highest-scoring training examples). I then present a generic",
-    "rawEventDetails": "Details Event Description Abstract: Attributing LLM outputs to the training examples that causally influence their behavior can give us visibility into LLMs\u2019 opaque reasoning and help us understand subtle persona changes such as emergent misaligment. Unfortunately, finding training data attribution algorithms which are both accurate and scalable has remained an elusive goal. I argue for separately studying an Estimation Problem (accurately estimating the causal effect of a training example) and a Retrieval Problem (efficiently finding the highest-scoring training examples). I then present a generic retrieval method for influential sequences which can be paired with a wide range of influence estimators (including EKFAC) and for which one can obtain high confidence about recall. I discuss how causal training data attribution can be used as a tool to assure LLM alignment. Bio: Roger is an Associate Professor of Computer Science at the University of Toronto, focusing on machine learning. Previously, he was a postdoc at the University of Toronto, after having received a Ph.D. at MIT, studying under Bill Freeman and Josh Tenenbaum. Before that, Roger did his undergraduate degree in symbolic systems and MS in computer science at Stanford University. Roger is a co-creator of Metacademy, a web site which uses a dependency graph of concepts to help you formulate personalized learning plans for machine learning and related topics.",
-    "rawExtractAbstract": "",
-    "rawExtractBio": "",
-    "cancelled": "",
-    "bannerImage": "",
-    "itemType": "advertisement",
-    "summaryRaw": "Efficient Retrieval of Influential LLM Training Examples",
-    "locationRaw": "Sherrerd Hall 101",
-    "mappingRules": [
-      "dais:summary-is-title"
-    ],
-    "locationRule": "unambiguous_room",
-    "summaryRest": "",
-    "titleSource": "ics",
-    "titleIsPlaceholder": false,
-    "mappingConflict": false
-  },
-  {
     "id": "quantum:ps_events:4071:delta:0",
     "guid": "ps_events:4071:delta:0",
     "sources": [
@@ -847,54 +642,6 @@
     "locationRaw": "EQuad J401",
     "mappingRules": [
       "quantum:series-title-dash-person"
-    ],
-    "locationRule": "unambiguous_room",
-    "summaryRest": "",
-    "titleSource": "ics",
-    "titleIsPlaceholder": false,
-    "mappingConflict": false
-  },
-  {
-    "id": "dais:ps_events:4571:delta:0",
-    "guid": "ps_events:4571:delta:0",
-    "sources": [
-      "dais"
-    ],
-    "platform": "princeton-site-builder",
-    "startsAt": "2026-10-30T17:30:00Z",
-    "endsAt": "2026-10-30T19:00:00Z",
-    "startTime": "2026-10-30T13:30:00",
-    "endTime": "2026-10-30T15:00:00",
-    "timezone": "America/New_York",
-    "title": "Blackfish: open source LLMs for fast, cheap, and reproducible AI",
-    "speakers": [],
-    "speaker": "",
-    "affiliation": "",
-    "series": "",
-    "tags": [],
-    "purposes": [
-      "engineering-newsletter",
-      "dais-newsletter"
-    ],
-    "rawCategories": [],
-    "unmappedTags": [],
-    "location": {
-      "name": "Julis Romo Rabinowitz Building",
-      "id": "",
-      "detail": "A01"
-    },
-    "urlRef": "https://dais.princeton.edu/events/2026/blackfish-open-source-llms-fast-cheap-and-reproducible-ai",
-    "content": "Instructor: Colin Swaney, Lead Research Software Engineer, Data-Driven Social ScienceResearchers often need to deploy open-source AI models for common tasks such as document digitization, chat completion, audio transcription. This process can be difficult when models are large enough to require cluster computing resources. This workshop introduces Blackfish, a free, point-and-click solution for researchers seeking access to advanced open-source AI models. We\u2019ll demonstrate how Blackfish leverages on-premise computing resources to run common machine learning workflows in a convenient",
-    "rawEventDetails": "Details Event Description Instructor: Colin Swaney, Lead Research Software Engineer, Data-Driven Social Science Researchers often need to deploy open-source AI models for common tasks such as document digitization, chat completion, audio transcription. This process can be difficult when models are large enough to require cluster computing resources. This workshop introduces Blackfish, a free, point-and-click solution for researchers seeking access to advanced open-source AI models. We\u2019ll demonstrate how Blackfish leverages on-premise computing resources to run common machine learning workflows in a convenient, secure, and reproducible manner.",
-    "rawExtractAbstract": "",
-    "rawExtractBio": "",
-    "cancelled": "",
-    "bannerImage": "",
-    "itemType": "advertisement",
-    "summaryRaw": "Blackfish: open source LLMs for fast, cheap, and reproducible AI",
-    "locationRaw": "Julis Romo Rabinowitz Building - A01",
-    "mappingRules": [
-      "dais:summary-is-title"
     ],
     "locationRule": "unambiguous_room",
     "summaryRest": "",
@@ -8539,7 +8286,7 @@
       "detail": "101"
     },
     "urlRef": "https://orfe.princeton.edu/events/2026/guang-cheng-university-california-los-angeles",
-    "content": "",
+    "content": "Abstract: Concentration inequalities can have a broader impact on finite-sample statistical inference when their bounds are sharp enough to be practically meaningful. In this talk, I present proofs of three well-known conjectures: the Berry\u2013Esseen constant conjecture, the Spielman\u2013Teng conjecture, and the two-sample Dvoretzky\u2013Kiefer\u2013Wolfowitz conjecture. These proofs were developed through a human\u2013AI collaboration in which human researchers provide the statistical motivation, formulate the problems, and more importantly develop a unified proof strategy, while AI checks the",
     "rawEventDetails": "Event Category S. S. Wilks Memorial Seminar in Statistics",
     "rawExtractAbstract": "",
     "rawExtractBio": "",

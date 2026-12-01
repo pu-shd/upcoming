@@ -1,62 +1,5 @@
 [
   {
-    "id": "orfe:ps_events:12716:delta:0",
-    "guid": "ps_events:12716:delta:0",
-    "sources": [
-      "orfe"
-    ],
-    "platform": "princeton-site-builder",
-    "startsAt": "2026-10-27T20:30:00Z",
-    "endsAt": "2026-10-27T21:30:00Z",
-    "startTime": "2026-10-27T16:30:00",
-    "endTime": "2026-10-27T17:30:00",
-    "timezone": "America/New_York",
-    "title": "The Computer in the Sky | Theoretically Speaking",
-    "speakers": [
-      {
-        "name": "Tim Roughgarden",
-        "affiliation": "Institute for Advanced Study"
-      }
-    ],
-    "speaker": "Tim Roughgarden, Institute for Advanced Study",
-    "affiliation": "Institute for Advanced Study",
-    "series": "ORFE Department Colloquia",
-    "tags": [
-      "colloquium"
-    ],
-    "purposes": [
-      "engineering-newsletter",
-      "dais-newsletter"
-    ],
-    "rawCategories": [
-      "ORFE Department Colloquia"
-    ],
-    "unmappedTags": [],
-    "location": {
-      "name": "Sherrerd Hall",
-      "id": "",
-      "detail": "101"
-    },
-    "urlRef": "https://orfe.princeton.edu/events/2026/tim-roughgarden-institute-advanced-study",
-    "content": "Abstract: Turing-complete blockchain protocols such as Ethereum approximate the idealized abstraction of a shared \u201ccomputer in the sky\u201d by augmenting the traditional internet with persistent-state and processing capabilities.This technology can, among other things, enable stronger notions of ownership of digital possessions than we have ever had before. Building the computer in the sky is hard (and scientifically fascinating), and requires the synthesis of multiple disciplines, both within computer science (distributed computing, cryptography, algorithmic game",
-    "rawEventDetails": "Details Event Description Abstract: Turing-complete blockchain protocols such as Ethereum approximate the idealized abstraction of a shared \u201ccomputer in the sky\u201d by augmenting the traditional internet with persistent-state and processing capabilities. This technology can, among other things, enable stronger notions of ownership of digital possessions than we have ever had before. Building the computer in the sky is hard (and scientifically fascinating), and requires the synthesis of multiple disciplines, both within computer science (distributed computing, cryptography, algorithmic game theory) and beyond (mechanism design, macroeconomics, finance, political science). This talk will survey some of Tim Roughgarden\u2019s work in the area and the practical impact it has had. Bio: Tim Roughgarden is a Professor in the School of Mathematics at the Institute for Advanced Study, on leave from the Department of Computer Science at Columbia University. He is also the Founding Head of Research at a16z crypto. Prior to joining Columbia, he spent 15 years on the computer science faculty at Stanford, following a PhD at Cornell and a postdoc at UC Berkeley. He works on the boundary of computer science and economics, and on the design, analysis, applications, and limitations of algorithms. Event Category ORFE Department Colloquia",
-    "rawExtractAbstract": "",
-    "rawExtractBio": "",
-    "cancelled": "",
-    "bannerImage": "",
-    "itemType": "advertisement",
-    "summaryRaw": "Tim Roughgarden, Institute for Advanced Study",
-    "locationRaw": "101 - Sherrerd Hall",
-    "mappingRules": [
-      "orfe:summary-is-speaker"
-    ],
-    "locationRule": "detail_dash_name",
-    "summaryRest": "",
-    "titleSource": "enriched",
-    "titleIsPlaceholder": false,
-    "mappingConflict": false
-  },
-  {
     "id": "materials:ps_events:4166:delta:0",
     "guid": "ps_events:4166:delta:0",
     "sources": [
@@ -2613,7 +2556,7 @@
       "detail": "101"
     },
     "urlRef": "https://orfe.princeton.edu/events/2026/guang-cheng-university-california-los-angeles",
-    "content": "",
+    "content": "Abstract: Concentration inequalities can have a broader impact on finite-sample statistical inference when their bounds are sharp enough to be practically meaningful. In this talk, I present proofs of three well-known conjectures: the Berry\u2013Esseen constant conjecture, the Spielman\u2013Teng conjecture, and the two-sample Dvoretzky\u2013Kiefer\u2013Wolfowitz conjecture. These proofs were developed through a human\u2013AI collaboration in which human researchers provide the statistical motivation, formulate the problems, and more importantly develop a unified proof strategy, while AI checks the",
     "rawEventDetails": "Event Category S. S. Wilks Memorial Seminar in Statistics",
     "rawExtractAbstract": "",
     "rawExtractBio": "",
