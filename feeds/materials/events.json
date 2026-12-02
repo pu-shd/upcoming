@@ -1,59 +1,5 @@
 [
   {
-    "id": "materials:ps_events:4166:delta:0",
-    "guid": "ps_events:4166:delta:0",
-    "sources": [
-      "materials"
-    ],
-    "platform": "princeton-site-builder",
-    "startsAt": "2026-10-28T16:05:00Z",
-    "endsAt": "2026-10-28T17:05:00Z",
-    "startTime": "2026-10-28T12:05:00",
-    "endTime": "2026-10-28T13:05:00",
-    "timezone": "America/New_York",
-    "title": "A PMI/PCCM SEMINAR SERIES Fall 2026 Talk by Joseph Fedeyko, Johnson Matthey",
-    "speakers": [
-      {
-        "name": "Joseph Fedeyko",
-        "affiliation": "Johnson Matthey"
-      }
-    ],
-    "speaker": "Joseph Fedeyko, Johnson Matthey",
-    "affiliation": "Johnson Matthey",
-    "series": "PMI/PCCM SEMINAR SERIES Fall 2026",
-    "tags": [
-      "seminar"
-    ],
-    "purposes": [
-      "engineering-newsletter"
-    ],
-    "rawCategories": [],
-    "unmappedTags": [],
-    "location": {
-      "name": "Bowen",
-      "id": "",
-      "detail": "222"
-    },
-    "urlRef": "https://materials.princeton.edu/events/2026/pmipccm-seminar-series-fall-2026-joseph-fedeyko-johnson-matthey",
-    "content": "Creating Abundance through CatalysisAbstract: Humanity is at a crossroads trying to drive future advancements in science and quality of life with significant challenges related to global climate change, economic insecurity, and natural resource constraints. The evolution of the energy landscape is one challenge that must be addressed to ensure that we continue to thrive. The centralized model to power generation is starting to fray; and whether that\u2019s related to supporting the rising need for data storage, electrification for mobility or the",
-    "rawEventDetails": "Details Event Description Creating Abundance through Catalysis Abstract : Humanity is at a crossroads trying to drive future advancements in science and quality of life with significant challenges related to global climate change, economic insecurity, and natural resource constraints. The evolution of the energy landscape is one challenge that must be addressed to ensure that we continue to thrive. The centralized model to power generation is starting to fray; and whether that\u2019s related to supporting the rising need for data storage, electrification for mobility or the technologies needed to combat climate change, a decentralized model needs to grow to replace it. This model creates new challenges with regards to emissions and efficiency, but potentially creates opportunities for new technologies and new fuels often driven by catalysis. Johnson Matthey\u2019s Clean Air Solutions team has been supporting a diverse range of industries from data centers to coal mines through these challenges leveraging our core competencies of platinum group metal refining and emission control as well as our growing strengths in fuel cells, carbon capture and methane removal. Here we will discuss some of those challenges and how as scientists we identify markets, partners and potential products, creating opportunities for ourselves as well as the partners we support. We will discuss some of the pitfalls product designers can face and share our insights into where new developments can make a meaningful difference toward designing a bright future. Bio : Joseph Fedeyko is currently the Business Development Manager for Johnson Matthey\u2019s Clean Air Solutions Team. He holds a Ph. D. in Chemical Engineering from the University of Delaware. Since joining Johnson Matthey in 2006, he has been the driving force for innovative technologies across catalysis, material development, process development, and system design, resulting in 50 granted patent families and significant product launches. In addition, he has dedicated his time to serving in several leadership roles in both the Catalysis Club of Philadelphia and the North-East Corridor Zeolite Association. His current role coordinates product development, engineering, sales and business development for existing stationary emission markets and the development of new market opportunities to support decarbonization and the energy transition.",
-    "rawExtractAbstract": "",
-    "rawExtractBio": "",
-    "cancelled": "",
-    "bannerImage": "",
-    "itemType": "advertisement",
-    "summaryRaw": "PMI/PCCM SEMINAR SERIES Fall 2026: Joseph Fedeyko, Johnson Matthey",
-    "locationRaw": "Bowen 222",
-    "mappingRules": [
-      "materials:series-person-affiliation"
-    ],
-    "locationRule": "unambiguous_room",
-    "summaryRest": "",
-    "titleSource": "fallback-speaker",
-    "titleIsPlaceholder": true,
-    "mappingConflict": false
-  },
-  {
     "id": "materials:ps_events:4116:delta:0",
     "guid": "ps_events:4116:delta:0",
     "sources": [
@@ -568,7 +514,7 @@
       "id": "",
       "detail": "222"
     },
-    "urlRef": "https://materials.princeton.edu/events/2027/pmipccm-seminar-series-spring-2027-alejandro-strachan-perdue-university",
+    "urlRef": "https://materials.princeton.edu/events/2027/pmipccm-seminar-series-spring-2027-alejandro-strachan-purdue-university",
     "content": "Abstract and bio coming soon.",
     "rawEventDetails": "Details Event Description Abstract and bio coming soon.",
     "rawExtractAbstract": "",
@@ -576,7 +522,7 @@
     "cancelled": "",
     "bannerImage": "",
     "itemType": "advertisement",
-    "summaryRaw": "PMI/PCCM SEMINAR SERIES Spring 2027: Alejandro Strachan, Perdue University",
+    "summaryRaw": "PMI/PCCM SEMINAR SERIES Spring 2027: Alejandro Strachan, Purdue University",
     "locationRaw": "Bowen 222",
     "mappingRules": [
       "materials:series-person-affiliation"
