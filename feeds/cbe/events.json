@@ -198,5 +198,56 @@
     "titleSource": "ics",
     "titleIsPlaceholder": false,
     "mappingConflict": false
+  },
+  {
+    "id": "cbe:ps_events:5531:delta:0",
+    "guid": "ps_events:5531:delta:0",
+    "sources": [
+      "cbe"
+    ],
+    "platform": "princeton-site-builder",
+    "startsAt": "2026-12-09T18:30:00Z",
+    "endsAt": "2026-12-09T20:00:00Z",
+    "startTime": "2026-12-09T13:30:00",
+    "endTime": "2026-12-09T15:00:00",
+    "timezone": "America/New_York",
+    "title": "High-throughput and Data-driven Approaches for the Design of Functional Polymers for Enzyme Stabilization and Mimicry",
+    "speakers": [],
+    "speaker": "",
+    "affiliation": "",
+    "series": "Final Public Oral Examinations",
+    "tags": [
+      "fpo"
+    ],
+    "purposes": [
+      "engineering-newsletter"
+    ],
+    "rawCategories": [
+      "Final Public Oral Examinations"
+    ],
+    "unmappedTags": [],
+    "location": {
+      "name": "SEAS-CBE",
+      "id": "",
+      "detail": "F236"
+    },
+    "urlRef": "https://cbe.princeton.edu/events/high-throughput-and-data-driven-approaches-design-functional-polymers-enzyme-stabilization",
+    "content": "Enzymes are natural catalysts with high activity and precise selectivity, making them attractive for chemical processing applications and as active materials in healthcare products. However, they often demonstrate poor stability when operating in conditions (e.g., temperatures, solvents, and pHs) in which they were not evolved to function, limiting their applicability. The vast polymer materials platform offers numerous strategies for enhancing enzyme stability under these conditions and, more recently, has enabled the development of synthetic materials that mimic enzyme function.",
+    "rawEventDetails": "Speaker Roshan Patel Details Event Description Enzymes are natural catalysts with high activity and precise selectivity, making them attractive for chemical processing applications and as active materials in healthcare products. However, they often demonstrate poor stability when operating in conditions (e.g., temperatures, solvents, and pHs) in which they were not evolved to function, limiting their applicability. The vast polymer materials platform offers numerous strategies for enhancing enzyme stability under these conditions and, more recently, has enabled the development of synthetic materials that mimic enzyme function. Paradoxically, the vastness and complexity of the polymer chemical space that enable these approaches are what make their design particularly challenging. Traditionally, this challenge has been addressed by performing physical experiments and molecular simulations to characterize the relationship between the chemical structure of the polymer and physical properties relevant to stabilization. More recently, machine learning and high-throughput methods have emerged as powerful tools for polymer design, enabling rapid and accurate modeling of structure\u2013property relationships and systematic exploration of large chemical design spaces to identify polymers with targeted properties. In this thesis, we leverage, analyze, and develop high-throughput methods (i.e., machine learning, experiments, simulations) to enable the design of complex biopolymers that stabilize enzymes or mimic enzyme properties. In addition to the discovery and design of functional materials, the insights gained from this work establish a foundation for the rapid future design of polymer materials for enzyme stabilization and mimicry.",
+    "rawExtractAbstract": "",
+    "rawExtractBio": "",
+    "cancelled": "",
+    "bannerImage": "",
+    "itemType": "advertisement",
+    "summaryRaw": "High-throughput and Data-driven Approaches for the Design of Functional Polymers for Enzyme Stabilization and Mimicry",
+    "locationRaw": "F236 SEAS-CBE",
+    "mappingRules": [
+      "cbe:summary-is-title"
+    ],
+    "locationRule": "unambiguous_room",
+    "summaryRest": "",
+    "titleSource": "ics",
+    "titleIsPlaceholder": false,
+    "mappingConflict": false
   }
 ]
