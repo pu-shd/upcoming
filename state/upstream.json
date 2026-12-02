@@ -1,10 +1,10 @@
 {
   "note": "Internal bookkeeping, not a published contract. Cache validators for conditional requests, and when each source's event pages were last scraped. See status.json for feed health.",
-  "generatedAt": "2026-12-02T20:43:55Z",
+  "generatedAt": "2026-12-02T21:02:28Z",
   "sources": {
     "ai": {
-      "etag": "\"1796047327\"",
-      "lastModified": "Mon, 30 Nov 2026 14:02:07 GMT",
+      "etag": "\"1796245346\"",
+      "lastModified": "Wed, 02 Dec 2026 21:02:26 GMT",
       "lastEnrichedAt": "2026-12-02T12:04:33Z"
     },
     "bioengineering": {
