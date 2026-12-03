@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T20:02:41Z",
+  "generatedAt": "2026-12-03T20:17:58Z",
   "purposes": {
     "engineering-newsletter": {
       "label": "Engineering events newsletter",
@@ -57,20 +57,17 @@
     }
   },
   "summary": {
-    "ok": 18,
-    "failed": 1,
+    "ok": 19,
     "disabled": 6,
-    "events": 184,
-    "stale": 5
+    "events": 176,
+    "stale": 0
   },
   "feeds": [
     {
       "path": "combos/all-no-fpo/events.json",
       "status": "ok",
-      "events": 180,
-      "stale": true,
-      "detail": "built from the last good copy of nam",
-      "lastSuccessAt": "2026-12-03T18:32:54Z",
+      "events": 172,
+      "lastSuccessAt": "2026-12-03T20:17:58Z",
       "sources": [
         "orfe",
         "citp",
@@ -94,10 +91,8 @@
     {
       "path": "combos/all/events.json",
       "status": "ok",
-      "events": 184,
-      "stale": true,
-      "detail": "built from the last good copy of nam",
-      "lastSuccessAt": "2026-12-03T18:32:54Z",
+      "events": 176,
+      "lastSuccessAt": "2026-12-03T20:17:58Z",
       "sources": [
         "orfe",
         "citp",
@@ -122,7 +117,7 @@
       "path": "combos/engineering/events.json",
       "status": "ok",
       "events": 46,
-      "lastSuccessAt": "2026-12-03T20:02:41Z",
+      "lastSuccessAt": "2026-12-03T20:17:58Z",
       "sources": [
         "cbe",
         "cee",
@@ -140,10 +135,8 @@
     {
       "path": "combos/seminars/events.json",
       "status": "ok",
-      "events": 59,
-      "stale": true,
-      "detail": "built from the last good copy of nam",
-      "lastSuccessAt": "2026-12-03T18:32:54Z",
+      "events": 58,
+      "lastSuccessAt": "2026-12-03T20:17:58Z",
       "sources": [
         "orfe",
         "citp",
@@ -165,9 +158,7 @@
       "path": "combos/sherrerd-hall/events.json",
       "status": "ok",
       "events": 29,
-      "stale": true,
-      "detail": "built from the last good copy of nam",
-      "lastSuccessAt": "2026-12-03T18:32:54Z",
+      "lastSuccessAt": "2026-12-03T20:17:58Z",
       "sources": [
         "orfe",
         "citp",
@@ -203,7 +194,7 @@
       "path": "feeds/ai/events.json",
       "status": "ok",
       "events": 20,
-      "lastSuccessAt": "2026-12-03T20:02:41Z",
+      "lastSuccessAt": "2026-12-03T20:17:58Z",
       "label": "Princeton AI Lab",
       "home": "https://ai.princeton.edu",
       "sources": [
@@ -217,7 +208,7 @@
       "path": "feeds/bioengineering/events.json",
       "status": "ok",
       "events": 11,
-      "lastSuccessAt": "2026-12-03T20:02:41Z",
+      "lastSuccessAt": "2026-12-03T20:17:58Z",
       "label": "Omenn-Darling Bioengineering Institute",
       "home": "https://bioengineering.princeton.edu",
       "sources": [
@@ -234,7 +225,7 @@
       "path": "feeds/cbe/events.json",
       "status": "ok",
       "events": 5,
-      "lastSuccessAt": "2026-12-03T20:02:41Z",
+      "lastSuccessAt": "2026-12-03T20:17:58Z",
       "label": "Chemical and Biological Engineering",
       "home": "https://cbe.princeton.edu",
       "sources": [
@@ -248,7 +239,7 @@
       "path": "feeds/cee/events.json",
       "status": "ok",
       "events": 13,
-      "lastSuccessAt": "2026-12-03T20:02:41Z",
+      "lastSuccessAt": "2026-12-03T20:17:58Z",
       "label": "Civil and Environmental Engineering",
       "home": "https://cee.princeton.edu",
       "sources": [
@@ -262,7 +253,7 @@
       "path": "feeds/citp/events.json",
       "status": "ok",
       "events": 21,
-      "lastSuccessAt": "2026-12-03T20:02:41Z",
+      "lastSuccessAt": "2026-12-03T20:17:58Z",
       "label": "Center for Information Technology Policy",
       "home": "https://citp.princeton.edu",
       "sources": [
@@ -277,7 +268,7 @@
       "path": "feeds/cs/events.json",
       "status": "ok",
       "events": 4,
-      "lastSuccessAt": "2026-12-03T20:02:41Z",
+      "lastSuccessAt": "2026-12-03T20:17:58Z",
       "label": "Computer Science",
       "home": "https://www.cs.princeton.edu",
       "sources": [
@@ -294,7 +285,7 @@
       "path": "feeds/dais/events.json",
       "status": "ok",
       "events": 28,
-      "lastSuccessAt": "2026-12-03T20:02:41Z",
+      "lastSuccessAt": "2026-12-03T20:17:58Z",
       "label": "Data and Intelligent Systems",
       "home": "https://dais.princeton.edu",
       "sources": [
@@ -323,7 +314,7 @@
       "path": "feeds/ece/events.json",
       "status": "ok",
       "events": 10,
-      "lastSuccessAt": "2026-12-03T20:02:41Z",
+      "lastSuccessAt": "2026-12-03T20:17:58Z",
       "label": "Electrical and Computer Engineering",
       "home": "https://ece.princeton.edu",
       "sources": [
@@ -354,7 +345,7 @@
       "path": "feeds/mae/events.json",
       "status": "ok",
       "events": 7,
-      "lastSuccessAt": "2026-12-03T20:02:41Z",
+      "lastSuccessAt": "2026-12-03T20:17:58Z",
       "label": "Mechanical and Aerospace Engineering",
       "home": "https://mae.princeton.edu",
       "sources": [
@@ -368,7 +359,7 @@
       "path": "feeds/materials/events.json",
       "status": "ok",
       "events": 18,
-      "lastSuccessAt": "2026-12-03T20:02:41Z",
+      "lastSuccessAt": "2026-12-03T20:17:58Z",
       "label": "Princeton Materials Institute",
       "home": "https://materials.princeton.edu",
       "sources": [
@@ -394,11 +385,9 @@
     },
     {
       "path": "feeds/nam/events.json",
-      "status": "failed",
-      "events": 9,
-      "stale": true,
-      "detail": "diff_threshold: 6 of 9 events disappeared (67%, band 50%). Confirm upstream, then rebuild with --allow-large-diff.",
-      "lastSuccessAt": "2026-12-03T18:32:54Z",
+      "status": "ok",
+      "events": 3,
+      "lastSuccessAt": "2026-12-03T20:17:58Z",
       "label": "Natural and Artificial Minds",
       "home": "https://nam.ai.princeton.edu",
       "sources": [
@@ -426,7 +415,7 @@
       "path": "feeds/orfe/events.json",
       "status": "ok",
       "events": 10,
-      "lastSuccessAt": "2026-12-03T20:02:41Z",
+      "lastSuccessAt": "2026-12-03T20:17:58Z",
       "label": "Operations Research and Financial Engineering",
       "home": "https://orfe.princeton.edu",
       "sources": [
@@ -440,8 +429,8 @@
     {
       "path": "feeds/quantum/events.json",
       "status": "ok",
-      "events": 23,
-      "lastSuccessAt": "2026-12-03T20:02:41Z",
+      "events": 21,
+      "lastSuccessAt": "2026-12-03T20:17:58Z",
       "label": "Princeton Quantum Initiative",
       "home": "https://quantum.princeton.edu",
       "sources": [
@@ -458,7 +447,7 @@
       "path": "feeds/robotics/events.json",
       "status": "ok",
       "events": 5,
-      "lastSuccessAt": "2026-12-03T20:02:41Z",
+      "lastSuccessAt": "2026-12-03T20:17:58Z",
       "label": "Princeton Robotics",
       "home": "https://robotics.princeton.edu",
       "sources": [

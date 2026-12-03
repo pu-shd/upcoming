@@ -104,62 +104,6 @@
     "mappingConflict": false
   },
   {
-    "id": "quantum:ps_events:3786:delta:0",
-    "guid": "ps_events:3786:delta:0",
-    "sources": [
-      "quantum"
-    ],
-    "platform": "princeton-site-builder",
-    "startsAt": "2026-11-02T17:10:00Z",
-    "endsAt": "2026-11-02T18:10:00Z",
-    "startTime": "2026-11-02T12:10:00",
-    "endTime": "2026-11-02T13:10:00",
-    "timezone": "America/New_York",
-    "title": "Quantum-computing frontiers in nuclear and particle physics",
-    "speakers": [
-      {
-        "name": "Zohreh Davoudi",
-        "affiliation": "University of Maryland"
-      }
-    ],
-    "speaker": "Zohreh Davoudi, University of Maryland",
-    "affiliation": "University of Maryland",
-    "series": "Princeton Quantum Colloquium",
-    "tags": [
-      "colloquium"
-    ],
-    "purposes": [
-      "engineering-newsletter"
-    ],
-    "rawCategories": [
-      "Princeton Quantum Colloquium"
-    ],
-    "unmappedTags": [],
-    "location": {
-      "name": "Bowen Hall",
-      "id": "",
-      "detail": ""
-    },
-    "urlRef": "https://quantum.princeton.edu/events/princeton-quantum-colloquium-quantum-computing-frontiers-nuclear-and-particle-physics-zohreh",
-    "content": "Title: Quantum-computing frontiers in nuclear and particle physics Abstract: How does matter evolve in the early universe or in high-energy particle collisions? What does the phase diagram of strongly interacting matter look like? How does a large nucleus respond dynamically to probes of new physics? Large, reliable quantum computers hold the promise of addressing these questions through first-principles simulations of matter. In this talk, I will motivate a quantum-computing program in nuclear and particle physics and describe progress",
-    "rawEventDetails": "Details Event Description Title: Quantum-computing frontiers in nuclear and particle physics Abstract: How does matter evolve in the early universe or in high-energy particle collisions? What does the phase diagram of strongly interacting matter look like? How does a large nucleus respond dynamically to probes of new physics? Large, reliable quantum computers hold the promise of addressing these questions through first-principles simulations of matter. In this talk, I will motivate a quantum-computing program in nuclear and particle physics and describe progress toward simulating systems governed by the fundamental interactions of the Standard Model or their effective descriptions. I will present current resource estimates for selected problems and showcase recent advances in implementations on quantum hardware and in theory-algorithm-experiment codesign. These advances are laying the groundwork for addressing fundamental questions in nuclear and particle physics with quantum computers. A light lunch will be served in the Bowen Atrium at 11:45am.",
-    "rawExtractAbstract": "",
-    "rawExtractBio": "",
-    "cancelled": "",
-    "bannerImage": "",
-    "itemType": "advertisement",
-    "summaryRaw": "Princeton Quantum Colloquium: Quantum-computing frontiers in nuclear and particle physics, Zohreh Davoudi (University of Maryland)",
-    "locationRaw": "Bowen Hall",
-    "mappingRules": [
-      "quantum:series-title-comma-person"
-    ],
-    "locationRule": "whole",
-    "summaryRest": "",
-    "titleSource": "ics",
-    "titleIsPlaceholder": false,
-    "mappingConflict": false
-  },
-  {
     "id": "orfe:ps_events:12766:delta:0",
     "guid": "ps_events:12766:delta:0",
     "sources": [
