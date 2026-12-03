@@ -282,8 +282,8 @@
     "mappingConflict": false
   },
   {
-    "id": "nam:ps_events:881:delta:0",
-    "guid": "ps_events:881:delta:0",
+    "id": "nam:ps_events:1356:delta:0",
+    "guid": "ps_events:1356:delta:0",
     "sources": [
       "nam"
     ],
@@ -293,7 +293,7 @@
     "startTime": "2026-12-04T10:30:00",
     "endTime": "2026-12-04T12:00:00",
     "timezone": "America/New_York",
-    "title": "The memories that come to mind; the futures that we imagine",
+    "title": "NAM Friday Talks: Marcelo Mattar, New York University",
     "speakers": [],
     "speaker": "",
     "affiliation": "",
@@ -309,20 +309,20 @@
       "id": "",
       "detail": "103"
     },
-    "urlRef": "https://nam.dais.princeton.edu/events/2026/memories-come-mind-futures-we-imagine",
-    "content": "Abstract: Every decision draws on a tiny fraction of what we can remember or imagine, so making a good decision depends on the right information coming to mind, at the right time: the right memories to retrieve, the right possibilities to consider. How does the brain learn to retrieve the right information under time and memory constraints? In this talk, I will present our lab's computational and experimental work for understanding the adaptive control of memory and planning. I'll present a resource-rational modeling framework that formalize the tradeoffs governing",
-    "rawEventDetails": "Details Event Description Abstract: Every decision draws on a tiny fraction of what we can remember or imagine, so making a good decision depends on the right information coming to mind, at the right time: the right memories to retrieve, the right possibilities to consider. How does the brain learn to retrieve the right information under time and memory constraints? In this talk, I will present our lab's computational and experimental work for understanding the adaptive control of memory and planning. I'll present a resource-rational modeling framework that formalize the tradeoffs governing which mental operations are worth performing and when deliberation should stop. Instantiating these models in recurrent neural networks allows us to ask how useful cognitive strategies and internal representations emerge through learning, linking the goals of cognition to candidate neural mechanisms. Alongside this modeling framework, I'll present our experiments using eye movements as a window into the contents and dynamics of thought. By tracking where people look as they remember and plan, we can probe which information they consider, how they revisit and combine it, and how these processes shape their choices. These measurements allow us to test models against the unfolding process of deliberation. Together, these approaches offer a framework for understanding how we learn to remember and think selectively, using limited cognitive resources to support flexible behavior.",
+    "urlRef": "https://nam.dais.princeton.edu/events/2026/nam-friday-talks-marcelo-mattar-new-york-university",
+    "content": "Title: The memories that come to mind; the futures that we imagine Speaker: Marcelo Mattar, New York University Every decision draws on a tiny fraction of what we can remember or imagine, so making a good decision depends on the right information coming to mind, at the right time: the right memories to retrieve, the right possibilities to consider. How does the brain learn to retrieve the right information under time and memory constraints? In this talk, I will present our lab\u2019s computational and experimental work for understanding the adaptive control of memory and",
+    "rawEventDetails": "Details Event Description Title: The memories that come to mind; the futures that we imagine Speaker: Marcelo Mattar, New York University Every decision draws on a tiny fraction of what we can remember or imagine, so making a good decision depends on the right information coming to mind, at the right time: the right memories to retrieve, the right possibilities to consider. How does the brain learn to retrieve the right information under time and memory constraints? In this talk, I will present our lab\u2019s computational and experimental work for understanding the adaptive control of memory and planning. I\u2019ll present a resource-rational modeling framework that formalize the tradeoffs governing which mental operations are worth performing and when deliberation should stop. Instantiating these models in recurrent neural networks allows us to ask how useful cognitive strategies and internal representations emerge through learning, linking the goals of cognition to candidate neural mechanisms. Alongside this modeling framework, I\u2019ll present our experiments using eye movements as a window into the contents and dynamics of thought. By tracking where people look as they remember and plan, we can probe which information they consider, how they revisit and combine it, and how these processes shape their choices. These measurements allow us to test models against the unfolding process of deliberation. Together, these approaches offer a framework for understanding how we learn to remember and think selectively, using limited cognitive resources to support flexible behavior.",
     "rawExtractAbstract": "",
     "rawExtractBio": "",
     "cancelled": "",
     "bannerImage": "",
     "itemType": "advertisement",
-    "summaryRaw": "The memories that come to mind; the futures that we imagine",
-    "locationRaw": "Bendheim House, 103",
+    "summaryRaw": "NAM Friday Talks: Marcelo Mattar, New York University",
+    "locationRaw": "Bendheim House 103",
     "mappingRules": [
       "nam:title"
     ],
-    "locationRule": "comma_room",
+    "locationRule": "unambiguous_room",
     "summaryRest": "",
     "titleSource": "ics",
     "titleIsPlaceholder": false,

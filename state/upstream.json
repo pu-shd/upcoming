@@ -1,10 +1,10 @@
 {
   "note": "Internal bookkeeping, not a published contract. Cache validators for conditional requests, and when each source's event pages were last scraped. See status.json for feed health.",
-  "generatedAt": "2026-12-03T15:02:24Z",
+  "generatedAt": "2026-12-03T15:29:31Z",
   "sources": {
     "ai": {
-      "etag": "\"1796309176\"",
-      "lastModified": "Thu, 03 Dec 2026 14:46:16 GMT",
+      "etag": "\"1796311767\"",
+      "lastModified": "Thu, 03 Dec 2026 15:29:27 GMT",
       "lastEnrichedAt": "2026-12-03T12:38:04Z"
     },
     "bioengineering": {
@@ -28,13 +28,13 @@
       "lastEnrichedAt": "2026-12-03T10:13:46Z"
     },
     "dais": {
-      "etag": "\"1796307549\"",
-      "lastModified": "Thu, 03 Dec 2026 14:19:09 GMT",
+      "etag": "\"1796311768\"",
+      "lastModified": "Thu, 03 Dec 2026 15:29:28 GMT",
       "lastEnrichedAt": "2026-12-03T12:38:04Z"
     },
     "ece": {
-      "etag": "\"1796227367\"",
-      "lastModified": "Wed, 02 Dec 2026 16:02:47 GMT",
+      "etag": "\"1796311766\"",
+      "lastModified": "Thu, 03 Dec 2026 15:29:26 GMT",
       "lastEnrichedAt": "2026-12-03T12:38:04Z"
     },
     "kellercenter": {
@@ -53,8 +53,8 @@
       "lastEnrichedAt": "2026-12-03T12:38:04Z"
     },
     "nam": {
-      "etag": "\"1796241430\"",
-      "lastModified": "Wed, 02 Dec 2026 19:57:10 GMT",
+      "etag": "\"1796311315\"",
+      "lastModified": "Thu, 03 Dec 2026 15:21:55 GMT",
       "lastEnrichedAt": "2026-12-03T12:38:04Z"
     },
     "orfe": {
