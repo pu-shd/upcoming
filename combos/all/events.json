@@ -9620,15 +9620,15 @@
     "startTime": "2027-02-17T12:05:00",
     "endTime": "2027-02-17T13:05:00",
     "timezone": "America/New_York",
-    "title": "A PMI/PCCM SEMINAR SERIES Spring 2027 Talk by Alejandro Strachan, Perdue University",
+    "title": "A PMI/PCCM SEMINAR SERIES Spring 2027 Talk by Alejandro Strachan, Purdue University",
     "speakers": [
       {
         "name": "Alejandro Strachan",
-        "affiliation": "Perdue University"
+        "affiliation": "Purdue University"
       }
     ],
-    "speaker": "Alejandro Strachan, Perdue University",
-    "affiliation": "Perdue University",
+    "speaker": "Alejandro Strachan, Purdue University",
+    "affiliation": "Purdue University",
     "series": "PMI/PCCM SEMINAR SERIES Spring 2027",
     "tags": [
       "seminar"
