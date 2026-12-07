@@ -2187,6 +2187,58 @@
     "mappingConflict": false
   },
   {
+    "id": "ece:ps_events:11436:delta:0",
+    "guid": "ps_events:11436:delta:0",
+    "sources": [
+      "ece"
+    ],
+    "platform": "princeton-site-builder",
+    "startsAt": "2026-12-15T15:00:00Z",
+    "endsAt": "2026-12-15T17:00:00Z",
+    "startTime": "2026-12-15T10:00:00",
+    "endTime": "2026-12-15T12:00:00",
+    "timezone": "America/New_York",
+    "title": "Hardware Mechanisms for AI Capability Control",
+    "speakers": [],
+    "speaker": "",
+    "affiliation": "",
+    "series": "Final Public Oral Examinations,Final Public Orals",
+    "tags": [
+      "fpo"
+    ],
+    "purposes": [
+      "engineering-newsletter"
+    ],
+    "rawCategories": [
+      "Final Public Oral Examinations",
+      "Final Public Orals"
+    ],
+    "unmappedTags": [],
+    "location": {
+      "name": "EQUAD",
+      "id": "",
+      "detail": "B205"
+    },
+    "urlRef": "https://ece.princeton.edu/events/hardware-mechanisms-ai-capability-control-0",
+    "content": "As AI capability scales faster than our ability to interpret its internals, frontier models have begun exhibiting unintended behaviors, motivating the need for robust safety mechanisms. Existing software guardrails share a fundamental weakness: they operate within the same stack as the models they constrain, making them vulnerable to a sufficiently capable AI with hard-to-interpret intent. Hardware, by contrast, imposes physical limits on available resources that directly determine AI capability, which no application can modify or",
+    "rawEventDetails": "Speaker Haiyue Ma Details Event Description As AI capability scales faster than our ability to interpret its internals, frontier models have begun exhibiting unintended behaviors, motivating the need for robust safety mechanisms. Existing software guardrails share a fundamental weakness: they operate within the same stack as the models they constrain, making them vulnerable to a sufficiently capable AI with hard-to-interpret intent. Hardware, by contrast, imposes physical limits on available resources that directly determine AI capability, which no application can modify or bypass. This thesis presents a layered framework for hardware-enforced AI safeguards across three levels of finer granularity: i) static architectural constraints, ii) dynamic mechanisms on throttling model performance, and iii) semantics-aware risk detection. First, this thesis presents Differential Architecture, a bottom-up methodology for static chip designs to selectively limit one workload's performance while preserving performance for other workloads. Rather than per-workload specialization, this approach characterizes each workload by its unique combination of general GPU resource bottlenecks, and identifies design points that constrain resources critical to one application without impacting others. This work further proposes cost-effective manufacturing strategies that implement these constraints through selective resource disabling on a single floor plan. Second, this thesis introduces microarchitectural knobs that dynamically throttle AI performance at runtime by adjusting fine-grained resource availability across the GPU memory hierarchy, including capacity and bandwidth. The proposed knobs demonstrate sufficient performance degradation sensitivity, fast and stable response when triggered, high selectivity that keeps the chip usable for many other workloads, and negligible implementation cost. Each knob is purposely built from well-established microarchitectural primitives to reduce design costs. Third, this thesis presents a hardware design for semantics-aware safeguards rooted in AI interpretability. While the first two levels bound AI\u2019s maximum capability, semantic control inspects its reasoning process and intervenes at the moment of intent. This work proposes a lightweight hardware checker that monitors internal representations and flags dangerous states with hidden computation latency and negligible overhead. Together, the three levels position hardware as a toolkit for AI safety enforcement that is difficult to bypass, filling the gap of fine-grained, layered mechanisms and opening a path towards hardware-facilitated semantics control. Adviser: David Wentzlaff",
+    "rawExtractAbstract": "",
+    "rawExtractBio": "",
+    "cancelled": "",
+    "bannerImage": "",
+    "itemType": "advertisement",
+    "summaryRaw": "Hardware Mechanisms for AI Capability Control",
+    "locationRaw": "EQUAD B205",
+    "mappingRules": [
+      "ece:summary-is-title"
+    ],
+    "locationRule": "unambiguous_room",
+    "summaryRest": "",
+    "titleSource": "ics",
+    "titleIsPlaceholder": false,
+    "mappingConflict": false
+  },
+  {
     "id": "mae:ps_events:4811:delta:0",
     "guid": "ps_events:4811:delta:0",
     "sources": [
