@@ -282,57 +282,6 @@
     "mappingConflict": false
   },
   {
-    "id": "ece:ps_events:11111:delta:0",
-    "guid": "ps_events:11111:delta:0",
-    "sources": [
-      "ece"
-    ],
-    "platform": "princeton-site-builder",
-    "startsAt": "2026-11-03T21:30:00Z",
-    "endsAt": "2026-11-03T22:30:00Z",
-    "startTime": "2026-11-03T16:30:00",
-    "endTime": "2026-11-03T17:30:00",
-    "timezone": "America/New_York",
-    "title": "Tracking and Controlling Disorder Across Time and Length Scales for Next-Generation Energy Materials",
-    "speakers": [],
-    "speaker": "",
-    "affiliation": "",
-    "series": "Electrical Engineering",
-    "tags": [],
-    "purposes": [
-      "engineering-newsletter"
-    ],
-    "rawCategories": [
-      "Electrical Engineering"
-    ],
-    "unmappedTags": [
-      "Electrical Engineering"
-    ],
-    "location": {
-      "name": "E-Quad; B-205",
-      "id": "",
-      "detail": ""
-    },
-    "urlRef": "https://ece.princeton.edu/events/tracking-and-controlling-disorder-across-time-and-length-scales-next-generation-energy",
-    "content": "Abstract: Growing electricity demands and climate targets are forcing unprecedented restructuring of our electrical grid. Solving these issues requires increasing renewable energy generation and storage capacity at exponential rates. To achieve this, we must rapidly improve existing technologies while discovering and optimising new materials and devices at unprecedented speed to ensure diverse, secure energy supply with resilient, domestic supply chains. However, unlike incumbent semiconductors, next-generation energy devices are highly disordered on multiple length",
-    "rawEventDetails": "Speaker Kyle Frohna Affiliation Stanford Energy Postdoctoral Fellow, Physics PhD Details Event Description Abstract: Growing electricity demands and climate targets are forcing unprecedented restructuring of our electrical grid. Solving these issues requires increasing renewable energy generation and storage capacity at exponential rates. To achieve this, we must rapidly improve existing technologies while discovering and optimising new materials and devices at unprecedented speed to ensure diverse, secure energy supply with resilient, domestic supply chains. However, unlike incumbent semiconductors, next-generation energy devices are highly disordered on multiple length scales, and this has massive implications for their operating principles, performance and stability. Understanding and improving these devices requires high resolution and throughput characterisation of this multiscale disorder. In this presentation, I will describe the development of multimodal microscopy toolkits sensitive to optoelectronic and electrochemical activity, crystal structure, and chemical composition. I will then detail their application to materials relevant for renewable energy generation and storage. Using halide perovskite semiconductors as a highly disordered model system, I will discuss the origins of their remarkable tolerance to extremely high concentrations of defects, the chemical and structural origins of this disorder, and how this disorder is predictive of solar cell performance and degradation. Then, in a range of rechargeable battery chemistries, I will show, with single particle resolution, how disorder can seed capacity loss and irreversible degradation, but can also unlock exciting new applications. I will highlight disorder as both a unifying challenge and design axis across a range of crucial technologies. Bio: Kyle Frohna is a Stanford Energy Postdoctoral Fellow in the Departments of Materials Science & Engineering and Electrical Engineering working with Professors William Chueh and Daniel Congreve where he develops tools to study batteries under operational conditions. He completed his PhD in Physics and an EPSRC Doctoral Prize Postdoctoral Fellowship at the Cavendish Laboratory, University of Cambridge in the group of Professor Sam Stranks studying halide perovskite materials and solar cells at the nanoscale and received the Woodruff PhD Thesis Prize from the Institute of Physics. He received his B.Sc. in Nanoscience: The Physics and Chemistry of Advanced Materials from Trinity College Dublin, Ireland, close to where he grew up. His research focuses on how to characterise, understand and manipulate disorder to improve next-generation energy materials with a latest thrust on coupling high-throughput experimentation with advanced characterisation. His work has been recognised with awards including the Cambridge Trust Scholarship, Schiff Foundation Studentship, Robert Gardiner Scholarship and the Winton Sustainability Fellowship. Outside of research, he is an avid heavy metal drummer and likes to practice olympic weightlifting. Sponsor Dane de Quilettes Contact Patricia Kuczmarski [email protected]",
-    "rawExtractAbstract": "",
-    "rawExtractBio": "",
-    "cancelled": "",
-    "bannerImage": "",
-    "itemType": "advertisement",
-    "summaryRaw": "Tracking and Controlling Disorder Across Time and Length Scales for Next-Generation Energy Materials",
-    "locationRaw": "E-Quad; B-205",
-    "mappingRules": [
-      "ece:summary-is-title"
-    ],
-    "locationRule": "whole",
-    "summaryRest": "",
-    "titleSource": "ics",
-    "titleIsPlaceholder": false,
-    "mappingConflict": false
-  },
-  {
     "id": "cee:ps_events:2501:delta:0",
     "guid": "ps_events:2501:delta:0",
     "sources": [
@@ -423,62 +372,6 @@
     "locationRaw": "F204 SEAS-CBE",
     "mappingRules": [
       "cbe:summary-is-title"
-    ],
-    "locationRule": "unambiguous_room",
-    "summaryRest": "",
-    "titleSource": "ics",
-    "titleIsPlaceholder": false,
-    "mappingConflict": false
-  },
-  {
-    "id": "mae:ps_events:4756:delta:0",
-    "guid": "ps_events:4756:delta:0",
-    "sources": [
-      "mae"
-    ],
-    "platform": "princeton-site-builder",
-    "startsAt": "2026-11-06T20:00:00Z",
-    "endsAt": "2026-11-06T21:00:00Z",
-    "startTime": "2026-11-06T15:00:00",
-    "endTime": "2026-11-06T16:00:00",
-    "timezone": "America/New_York",
-    "title": "Current Understanding and Unsolved Problems in the Thermal Conductivity of Materials",
-    "speakers": [
-      {
-        "name": "Dr. David Cahill",
-        "affiliation": "University of Illinois Urbana-Champaign"
-      }
-    ],
-    "speaker": "Dr. David Cahill, University of Illinois Urbana-Champaign",
-    "affiliation": "University of Illinois Urbana-Champaign",
-    "series": "MAE Departmental Seminars",
-    "tags": [
-      "seminar"
-    ],
-    "purposes": [
-      "engineering-newsletter"
-    ],
-    "rawCategories": [
-      "MAE Departmental Seminars"
-    ],
-    "unmappedTags": [],
-    "location": {
-      "name": "Bowen Hall",
-      "id": "",
-      "detail": "222"
-    },
-    "urlRef": "https://mae.princeton.edu/events/2026/current-understanding-and-unsolved-problems-thermal-conductivity-materials",
-    "content": "Abstract:Thermal conductivity is a basic and familiar property of materials: silver spoons conduct heat well and plastic does not. High thermal conductivity is desirable for heat exchangers and thermal management while low thermal conductivity is needed for thermal insulation. In recent years, the combined efforts of materials scientists, engineers, physicists, and chemists have succeeded in pushing-back long-established limits in the thermal conductivity of materials. Advances in experimental methods have expanded the range of materials that can be studied with high throughput and",
-    "rawEventDetails": "Details Event Description Abstract: Thermal conductivity is a basic and familiar property of materials: silver spoons conduct heat well and plastic does not. High thermal conductivity is desirable for heat exchangers and thermal management while low thermal conductivity is needed for thermal insulation. In recent years, the combined efforts of materials scientists, engineers, physicists, and chemists have succeeded in pushing-back long-established limits in the thermal conductivity of materials. Advances in experimental methods have expanded the range of materials that can be studied with high throughput and high accuracy. Theory and computation are playing an increasingly importantrole in guiding and interpreting experiments. In this lecture, I will highlight recent discoveries of extremes of thermal conductivity of materials using examples from hard and soft matter (cubic boron arsenide, ultra-high molecular weight polyethylene, disordered layered 2D materials, functionalized fullerenes) and our work on expanding the upper and lower limits of the thermal conductivity ofcommon polymers (polyurethanes, epoxies, polyesters, and polyimides). Bio: Dr. David Cahill is the Grainger Distinguished Chair in Engineering, and Professor of Materials Science and Engineering at the University of Illinois Urbana-Champaign. He served as department head from 2010 to 2018. His research program advances physical insights on thermal transport at the nanoscale; extremes of low and high thermal conductivity in polymers; thermal metrology for microelectronics;the thermal science of electrochemical cells and battery materials; and materials for quantum computing. Cahill received the 2018 Innovation in Materials Characterization Award of the Materials Research Society, the 2015 Touloukian Award of the American Society of Mechanical Engineers, and the Klemens Award from the International Conference on Phonon Scattering in Condensed Matter. He is a fellow of the MRS, the American Physical Society, the AAAS, and is an elected member of the American Academy of Arts and Sciences. Event Category MAE Departmental Seminars",
-    "rawExtractAbstract": "",
-    "rawExtractBio": "",
-    "cancelled": "",
-    "bannerImage": "",
-    "itemType": "advertisement",
-    "summaryRaw": "Current Understanding and Unsolved Problems in the Thermal Conductivity of Materials",
-    "locationRaw": "Bowen Hall 222",
-    "mappingRules": [
-      "mae:summary-is-title"
     ],
     "locationRule": "unambiguous_room",
     "summaryRest": "",
