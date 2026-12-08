@@ -813,6 +813,53 @@
     "mappingConflict": false
   },
   {
+    "id": "ai:ps_events:4451:delta:0",
+    "guid": "ps_events:4451:delta:0",
+    "sources": [
+      "ai"
+    ],
+    "platform": "princeton-site-builder",
+    "startsAt": "2026-12-08T20:00:00Z",
+    "endsAt": "2026-12-08T21:00:00Z",
+    "startTime": "2026-12-08T15:00:00",
+    "endTime": "2026-12-08T16:00:00",
+    "timezone": "America/New_York",
+    "title": "NAM Hot Chocolate and Reflections Social",
+    "speakers": [],
+    "speaker": "",
+    "affiliation": "",
+    "series": "",
+    "tags": [],
+    "purposes": [
+      "engineering-newsletter"
+    ],
+    "rawCategories": [],
+    "unmappedTags": [],
+    "location": {
+      "name": "Princeton AI Step Down",
+      "id": "",
+      "detail": ""
+    },
+    "urlRef": "https://ai.dais.princeton.edu/events/2026/nam-hot-chocolate-and-reflections-social",
+    "content": "Celebrate the end of the semester and partake in some holiday hot chocolate with the NAM community. Reflect on research from the past semester, and make new interdisciplinary friends for the year ahead. Vegan options will be available.",
+    "rawEventDetails": "Details Event Description Celebrate the end of the semester and partake in some holiday hot chocolate with the NAM community. Reflect on research from the past semester, and make new interdisciplinary friends for the year ahead. Vegan options will be available.",
+    "rawExtractAbstract": "",
+    "rawExtractBio": "",
+    "cancelled": "",
+    "bannerImage": "",
+    "itemType": "advertisement",
+    "summaryRaw": "NAM Hot Chocolate and Reflections Social",
+    "locationRaw": "Princeton AI Step Down",
+    "mappingRules": [
+      "ai:title"
+    ],
+    "locationRule": "whole",
+    "summaryRest": "",
+    "titleSource": "ics",
+    "titleIsPlaceholder": false,
+    "mappingConflict": false
+  },
+  {
     "id": "ai:ps_events:4436:delta:0",
     "guid": "ps_events:4436:delta:0",
     "sources": [

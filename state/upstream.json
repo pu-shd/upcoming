@@ -1,10 +1,10 @@
 {
   "note": "Internal bookkeeping, not a published contract. Cache validators for conditional requests, and when each source's event pages were last scraped. See status.json for feed health.",
-  "generatedAt": "2026-12-08T14:41:16Z",
+  "generatedAt": "2026-12-08T15:02:02Z",
   "sources": {
     "ai": {
-      "etag": "\"1796667971\"",
-      "lastModified": "Mon, 07 Dec 2026 18:26:11 GMT",
+      "etag": "\"1796742119\"",
+      "lastModified": "Tue, 08 Dec 2026 15:01:59 GMT",
       "lastEnrichedAt": "2026-12-08T13:02:06Z"
     },
     "bioengineering": {
@@ -28,8 +28,8 @@
       "lastEnrichedAt": "2026-12-08T12:29:10Z"
     },
     "dais": {
-      "etag": "\"1796740875\"",
-      "lastModified": "Tue, 08 Dec 2026 14:41:15 GMT",
+      "etag": "\"1796742120\"",
+      "lastModified": "Tue, 08 Dec 2026 15:02:00 GMT",
       "lastEnrichedAt": "2026-12-08T13:02:06Z"
     },
     "ece": {
@@ -53,8 +53,8 @@
       "lastEnrichedAt": "2026-12-08T13:02:06Z"
     },
     "nam": {
-      "etag": "\"1796666882\"",
-      "lastModified": "Mon, 07 Dec 2026 18:08:02 GMT",
+      "etag": "\"1796741238\"",
+      "lastModified": "Tue, 08 Dec 2026 14:47:18 GMT",
       "lastEnrichedAt": "2026-12-08T13:02:06Z"
     },
     "orfe": {
