@@ -1,6 +1,6 @@
 {
   "note": "Internal bookkeeping, not a published contract. Cache validators for conditional requests, and when each source's event pages were last scraped. See status.json for feed health.",
-  "generatedAt": "2026-12-09T08:16:35Z",
+  "generatedAt": "2026-12-09T09:13:53Z",
   "sources": {
     "ai": {
       "etag": "\"1796742119\"",
@@ -13,13 +13,13 @@
       "lastEnrichedAt": "2026-12-08T13:02:06Z"
     },
     "cbe": {
-      "etag": "\"1796763912\"",
-      "lastModified": "Tue, 08 Dec 2026 21:05:12 GMT",
+      "etag": "\"1796807631\"",
+      "lastModified": "Wed, 09 Dec 2026 09:13:51 GMT",
       "lastEnrichedAt": "2026-12-08T13:02:06Z"
     },
     "cee": {
-      "etag": "\"1795462920\"",
-      "lastModified": "Mon, 23 Nov 2026 19:42:00 GMT",
+      "etag": "\"1796807632\"",
+      "lastModified": "Wed, 09 Dec 2026 09:13:52 GMT",
       "lastEnrichedAt": "2026-12-08T13:02:06Z"
     },
     "citp": {
@@ -33,8 +33,8 @@
       "lastEnrichedAt": "2026-12-08T13:02:06Z"
     },
     "ece": {
-      "etag": "\"1796804191\"",
-      "lastModified": "Wed, 09 Dec 2026 08:16:31 GMT",
+      "etag": "\"1796807630\"",
+      "lastModified": "Wed, 09 Dec 2026 09:13:50 GMT",
       "lastEnrichedAt": "2026-12-08T13:02:06Z"
     },
     "kellercenter": {
@@ -48,8 +48,8 @@
       "lastEnrichedAt": "2026-12-08T13:02:06Z"
     },
     "materials": {
-      "etag": "\"1796413265\"",
-      "lastModified": "Fri, 04 Dec 2026 19:41:05 GMT",
+      "etag": "\"1796805073\"",
+      "lastModified": "Wed, 09 Dec 2026 08:31:13 GMT",
       "lastEnrichedAt": "2026-12-08T13:02:06Z"
     },
     "nam": {
@@ -58,18 +58,18 @@
       "lastEnrichedAt": "2026-12-08T13:02:06Z"
     },
     "orfe": {
-      "etag": "\"1796663717\"",
-      "lastModified": "Mon, 07 Dec 2026 17:15:17 GMT",
+      "etag": "\"1796807273\"",
+      "lastModified": "Wed, 09 Dec 2026 09:07:53 GMT",
       "lastEnrichedAt": "2026-12-09T07:13:12Z"
     },
     "quantum": {
-      "etag": "\"1796329073\"",
-      "lastModified": "Thu, 03 Dec 2026 20:17:53 GMT",
+      "etag": "\"1796807630\"",
+      "lastModified": "Wed, 09 Dec 2026 09:13:50 GMT",
       "lastEnrichedAt": "2026-12-08T13:02:06Z"
     },
     "robotics": {
-      "etag": "\"1796752931\"",
-      "lastModified": "Tue, 08 Dec 2026 18:02:11 GMT",
+      "etag": "\"1796807632\"",
+      "lastModified": "Wed, 09 Dec 2026 09:13:52 GMT",
       "lastEnrichedAt": "2026-12-08T13:02:06Z"
     }
   }
