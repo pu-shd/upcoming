@@ -1,15 +1,15 @@
 {
   "note": "Internal bookkeeping, not a published contract. Cache validators for conditional requests, and when each source's event pages were last scraped. See status.json for feed health.",
-  "generatedAt": "2026-12-09T09:13:53Z",
+  "generatedAt": "2026-12-09T10:12:48Z",
   "sources": {
     "ai": {
-      "etag": "\"1796742119\"",
-      "lastModified": "Tue, 08 Dec 2026 15:01:59 GMT",
+      "etag": "\"1796811165\"",
+      "lastModified": "Wed, 09 Dec 2026 10:12:45 GMT",
       "lastEnrichedAt": "2026-12-08T13:02:06Z"
     },
     "bioengineering": {
-      "etag": "\"1796653479\"",
-      "lastModified": "Mon, 07 Dec 2026 14:24:39 GMT",
+      "etag": "\"1796811165\"",
+      "lastModified": "Wed, 09 Dec 2026 10:12:45 GMT",
       "lastEnrichedAt": "2026-12-08T13:02:06Z"
     },
     "cbe": {
@@ -23,13 +23,13 @@
       "lastEnrichedAt": "2026-12-08T13:02:06Z"
     },
     "citp": {
-      "etag": "\"1796740873\"",
-      "lastModified": "Tue, 08 Dec 2026 14:41:13 GMT",
+      "etag": "\"1796809395\"",
+      "lastModified": "Wed, 09 Dec 2026 09:43:15 GMT",
       "lastEnrichedAt": "2026-12-09T07:13:12Z"
     },
     "dais": {
-      "etag": "\"1796742120\"",
-      "lastModified": "Tue, 08 Dec 2026 15:02:00 GMT",
+      "etag": "\"1796811167\"",
+      "lastModified": "Wed, 09 Dec 2026 10:12:47 GMT",
       "lastEnrichedAt": "2026-12-08T13:02:06Z"
     },
     "ece": {
@@ -43,8 +43,8 @@
       "lastEnrichedAt": "2026-10-19T17:02:39Z"
     },
     "mae": {
-      "etag": "\"1796676076\"",
-      "lastModified": "Mon, 07 Dec 2026 20:41:16 GMT",
+      "etag": "\"1796810472\"",
+      "lastModified": "Wed, 09 Dec 2026 10:01:12 GMT",
       "lastEnrichedAt": "2026-12-08T13:02:06Z"
     },
     "materials": {
@@ -53,8 +53,8 @@
       "lastEnrichedAt": "2026-12-08T13:02:06Z"
     },
     "nam": {
-      "etag": "\"1796741238\"",
-      "lastModified": "Tue, 08 Dec 2026 14:47:18 GMT",
+      "etag": "\"1796810547\"",
+      "lastModified": "Wed, 09 Dec 2026 10:02:27 GMT",
       "lastEnrichedAt": "2026-12-08T13:02:06Z"
     },
     "orfe": {
