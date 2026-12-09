@@ -512,6 +512,7 @@ def _cmd_publish(registry_path: str, args: argparse.Namespace) -> int:
             previous=previous_payload(out_root, f"feeds/{source.slug}/events.json"),
             allow_large_diff=args.allow_large_diff,
             held=held,
+            now=moment,
         )
         results[source.slug] = result
         if result.ok:

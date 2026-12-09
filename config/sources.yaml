@@ -323,7 +323,10 @@ sources:
     expectations:
       summary_role: rules
       max_location_declined_rate: 0.4
-      max_placeholder_title_rate: 0.85
+      # Was 0.85, breached on 2026-12-09 at 14 of 16 once the last titled fall event aged
+      # out: between semesters the feed is the untitled spring series plus a symposium or
+      # two, about 92%. 0.95 still alerts if the symposia lose their titles as well.
+      max_placeholder_title_rate: 0.95
 
   - slug: ece
     label: Electrical and Computer Engineering
