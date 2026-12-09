@@ -1,61 +1,5 @@
 [
   {
-    "id": "quantum:ps_events:3816:delta:0",
-    "guid": "ps_events:3816:delta:0",
-    "sources": [
-      "quantum"
-    ],
-    "platform": "princeton-site-builder",
-    "startsAt": "2026-11-09T17:10:00Z",
-    "endsAt": "2026-11-09T18:10:00Z",
-    "startTime": "2026-11-09T12:10:00",
-    "endTime": "2026-11-09T13:10:00",
-    "timezone": "America/New_York",
-    "title": "Quantum error correction with trapped ions",
-    "speakers": [
-      {
-        "name": "Andrew Potter",
-        "affiliation": "Quantinuum"
-      }
-    ],
-    "speaker": "Andrew Potter, Quantinuum",
-    "affiliation": "Quantinuum",
-    "series": "Princeton Quantum Colloquium",
-    "tags": [
-      "colloquium"
-    ],
-    "purposes": [
-      "engineering-newsletter"
-    ],
-    "rawCategories": [
-      "Princeton Quantum Colloquium"
-    ],
-    "unmappedTags": [],
-    "location": {
-      "name": "Bowen Hall",
-      "id": "",
-      "detail": ""
-    },
-    "urlRef": "https://quantum.princeton.edu/events/princeton-quantum-colloquium-quantum-error-correction-trapped-ions-andrew-potter-quantinuum",
-    "content": "Title: Quantum error correction with trapped ionsAbstract: To unlock the full power of quantum computers, fault-tolerant computation with error-corrected logical qubits must achieve the ultralow error rates needed for large-scale applications. This talk will highlight recent experimental progress in quantum error correction (QEC) and fault-tolerant logical operations on Quantinuum\u2019s Helios, a 98-qubit trapped-ion quantum processor. First, I will describe demonstrations of exponential error suppression with increasing code distance for quantum",
-    "rawEventDetails": "Details Event Description Title: Quantum error correction with trapped ions Abstract: To unlock the full power of quantum computers, fault-tolerant computation with error-corrected logical qubits must achieve the ultralow error rates needed for large-scale applications. This talk will highlight recent experimental progress in quantum error correction (QEC) and fault-tolerant logical operations on Quantinuum\u2019s Helios, a 98-qubit trapped-ion quantum processor. First, I will describe demonstrations of exponential error suppression with increasing code distance for quantum memory and two-qubit logic using triangular color codes. These experiments achieved record-low logical failure rates around one error per 200,000 operations. Further, logical errors falling by more than an order of magnitude at each successive increase in code size. Second, I will present experimental validation of quantum memory and fast computation using the c4-helix code \u2014 a [[20,2,6]] non-planar code with encoding rate nearly 4x higher than surface codes, which supports a large set of fast logical Clifford gates through \u201cinstantaneous\u201d virtual qubit relabeling (code automorphisms). A light lunch will be served in the Bowen Atrium at 11:45am.",
-    "rawExtractAbstract": "",
-    "rawExtractBio": "",
-    "cancelled": "",
-    "bannerImage": "",
-    "itemType": "advertisement",
-    "summaryRaw": "Princeton Quantum Colloquium: Quantum error correction with trapped ions, Andrew Potter (Quantinuum)",
-    "locationRaw": "Bowen Hall",
-    "mappingRules": [
-      "quantum:series-title-comma-person"
-    ],
-    "locationRule": "whole",
-    "summaryRest": "",
-    "titleSource": "ics",
-    "titleIsPlaceholder": false,
-    "mappingConflict": false
-  },
-  {
     "id": "quantum:ps_events:4091:delta:0",
     "guid": "ps_events:4091:delta:0",
     "sources": [
@@ -1041,14 +985,14 @@
     "startTime": "2026-12-11T12:00:00",
     "endTime": "2026-12-11T14:00:00",
     "timezone": "America/New_York",
-    "title": "A Quantum Group Meeting Talk by Guillaume Bornet, Thompson Group",
+    "title": "Improving Two",
     "speakers": [
       {
-        "name": "Guillaume Bornet",
+        "name": "Qubit Gate Fidelity in Arrays of \u00b9\u2077\u00b9Yb - Guillaume Bornet",
         "affiliation": "Thompson Group"
       }
     ],
-    "speaker": "Guillaume Bornet, Thompson Group",
+    "speaker": "Qubit Gate Fidelity in Arrays of \u00b9\u2077\u00b9Yb - Guillaume Bornet, Thompson Group",
     "affiliation": "Thompson Group",
     "series": "Quantum Group Meeting",
     "tags": [
@@ -1066,23 +1010,23 @@
       "id": "",
       "detail": "J401"
     },
-    "urlRef": "https://quantum.princeton.edu/events/quantum-group-meeting-tbd-guillaume-bornet-thompson-group",
-    "content": "Title: TBDAbstract: TBDLunch will be provided at 12:00 PM in EQuad J401.",
+    "urlRef": "https://quantum.princeton.edu/events/quantum-group-meeting-improving-two-qubit-gate-fidelity-arrays-%C2%B9%E2%81%B7%C2%B9yb-guillaume-bornet",
+    "content": "Title: Improving Two-Qubit Gate Fidelity in Arrays of \u00b9\u2077\u00b9YbAbstract: Neutral-atom arrays have emerged as a leading platform for scalable quantum computing, combining long coherence times, precise optical control, and reconfigurable connectivity. Ytterbium offers particular advantages through its metastable-state qubits: leakage to the ground state can be detected, converting physical errors into erasures with known locations, while single-photon excitation to Rydberg states enables high-fidelity two-qubit gates.In this talk, I will present",
     "rawEventDetails": "Details Event Description Title: TBD Abstract: TBD Lunch will be provided at 12:00 PM in EQuad J401.",
     "rawExtractAbstract": "",
     "rawExtractBio": "",
     "cancelled": "",
     "bannerImage": "",
     "itemType": "advertisement",
-    "summaryRaw": "Quantum Group Meeting: TBD - Guillaume Bornet (Thompson Group)",
+    "summaryRaw": "Quantum Group Meeting: Improving Two-Qubit Gate Fidelity in Arrays of \u00b9\u2077\u00b9Yb - Guillaume Bornet (Thompson Group)",
     "locationRaw": "EQuad J401",
     "mappingRules": [
       "quantum:series-title-dash-person"
     ],
     "locationRule": "unambiguous_room",
     "summaryRest": "",
-    "titleSource": "fallback-speaker",
-    "titleIsPlaceholder": true,
+    "titleSource": "ics",
+    "titleIsPlaceholder": false,
     "mappingConflict": false
   },
   {
