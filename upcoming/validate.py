@@ -22,9 +22,11 @@ import collections
 import os
 from collections.abc import Mapping, Sequence
 from dataclasses import dataclass, field
+from datetime import datetime
 from pathlib import Path
 from typing import Any, Literal
 
+from .clock import parse as parse_instant
 from .errors import ConfigFatal
 from .model import Event
 from .registry import SourceConfig
@@ -272,39 +274,63 @@ def gate_uid_pattern(events: Sequence[Event], source: SourceConfig) -> GateResul
 
 
 def gate_diff_threshold(
-    events: Sequence[Event], source: SourceConfig, previous: Sequence[Mapping[str, Any]] | None
+    events: Sequence[Event],
+    source: SourceConfig,
+    previous: Sequence[Mapping[str, Any]] | None,
+    *,
+    now: datetime | None = None,
 ) -> GateResult:
-    """How much of the previously published feed disappeared.
+    """How much of the previously published feed disappeared before it happened.
 
     The one output-side gate, and the one that catches a truncated upstream response: a
     feed that returns 3 events instead of 23 is schema-valid and passes every other check.
     Skipped when the previous feed was too small for a ratio to mean anything.
+
+    Given ``now``, a previous event that has already started is left out of the count:
+    departmental feeds drop held events after a few weeks, and on 2026-12-09 cee shedding
+    its seven oldest seminars read as a 54% collapse and failed every run for a day. An
+    event whose start cannot be read is kept in, since it is not evidence of being over.
+    Without ``now`` every previous event counts, which is the stricter reading.
     """
     if previous is None:
         return GateResult("diff_threshold", "pass", "no previously published feed to compare")
-    if len(previous) <= 3:
-        return GateResult("diff_threshold", "pass", "previous feed too small to threshold")
 
-    before = {r.get("id") for r in previous}
+    held = [r for r in previous if now is not None and _started(r, now)]
+    compared = [r for r in previous if not (now is not None and _started(r, now))]
+    noun = "upcoming events" if now is not None else "events"
+    if len(compared) <= 3:
+        return GateResult(
+            "diff_threshold", "pass", f"previous feed has too few {noun} to threshold"
+        )
+
+    before = {r.get("id") for r in compared}
     after = {e.id for e in events}
     removed = before - after
     ratio = len(removed) / len(before)
     ceiling = source.expectations.max_removed_ratio
+    added = len(after - {r.get("id") for r in previous})
 
     if ratio > ceiling:
         return GateResult(
             "diff_threshold",
             "fail",
-            f"{len(removed)} of {len(before)} events disappeared ({ratio:.0%}, band "
+            f"{len(removed)} of {len(before)} {noun} disappeared ({ratio:.0%}, band "
             f"{ceiling:.0%}). Confirm upstream, then rebuild with --allow-large-diff.",
-            {"removed": len(removed), "added": len(after - before), "rate": round(ratio, 3)},
+            {"removed": len(removed), "added": added, "rate": round(ratio, 3)},
         )
     return GateResult(
         "diff_threshold",
         "pass",
-        f"+{len(after - before)} -{len(removed)} against the previous feed",
-        {"removed": len(removed), "added": len(after - before)},
+        f"+{added} -{len(removed)} against the previous feed"
+        + (f", {len(held)} already-held event(s) not compared" if held else ""),
+        {"removed": len(removed), "added": added, "held": len(held)},
     )
+
+
+def _started(record: Mapping[str, Any], now: datetime) -> bool:
+    """Whether a published record's start is readable and no later than ``now``."""
+    starts = parse_instant(str(record.get("startsAt", "")))
+    return starts is not None and starts < now
 
 
 #: Gates that need only the events. ``diff_threshold`` takes the previous feed too.
@@ -325,6 +351,7 @@ def run_gates(
     *,
     previous: Sequence[Mapping[str, Any]] | None = None,
     allow_large_diff: bool = False,
+    now: datetime | None = None,
 ) -> tuple[GateResult, ...]:
     """Every gate, in a fixed order, all of them run.
 
@@ -333,7 +360,7 @@ def run_gates(
     """
     results = [gate(events, source) for gate in GATES]
     if not allow_large_diff:
-        results.append(gate_diff_threshold(events, source, previous))
+        results.append(gate_diff_threshold(events, source, previous, now=now))
     return tuple(results)
 
 

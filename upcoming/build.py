@@ -17,6 +17,7 @@ from __future__ import annotations
 import json
 from collections.abc import Mapping, Sequence
 from dataclasses import dataclass, field, replace
+from datetime import datetime
 from pathlib import Path
 from typing import Any
 
@@ -203,6 +204,7 @@ def build_from_text(
     allow_large_diff: bool = False,
     schema_dir: str | Path = "schema",
     held: Mapping[str, Event] | None = None,
+    now: datetime | None = None,
 ) -> BuildResult:
     """Build one source, attributing any failure to it rather than raising onward.
 
@@ -229,7 +231,7 @@ def build_from_text(
 
     # Gates run on every build, not only when something looks wrong: the failures they
     # catch are all shapes that satisfy the schema completely.
-    gates = run_gates(events, source, previous=previous, allow_large_diff=allow_large_diff)
+    gates = run_gates(events, source, previous=previous, allow_large_diff=allow_large_diff, now=now)
     if problems := failures(gates):
         return BuildResult(source=source.slug, status="failed", diagnostics=problems, gates=gates)
 
@@ -338,6 +340,7 @@ def build_from_file(
     allow_large_diff: bool = False,
     schema_dir: str | Path = "schema",
     held: Mapping[str, Event] | None = None,
+    now: datetime | None = None,
 ) -> BuildResult:
     """Build one source from an ICS file on disk."""
     try:
@@ -354,6 +357,7 @@ def build_from_file(
         allow_large_diff=allow_large_diff,
         schema_dir=schema_dir,
         held=held,
+        now=now,
     )
 
 
