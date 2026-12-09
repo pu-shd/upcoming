@@ -985,3 +985,9 @@ def test_a_chain_that_deliberately_omits_whole_is_allowed(tmp_path: Path) -> Non
         "sentinel",
         "detail_dash_name",
     )
+
+
+def test_materials_declares_a_band_wide_enough_for_the_break(registry) -> None:
+    """Between semesters materials lists the untitled spring series and little else."""
+    materials = registry.by_slug("materials")
+    assert materials.expectations.max_placeholder_title_rate >= 0.95

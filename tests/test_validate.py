@@ -1,7 +1,9 @@
 """The plausibility gates, against the end-of-semester shapes that tripped them.
 
-From 2026-12-09, when every Publish run failed for a day although nothing upstream was
-wrong: cee's ICS dropped its seven oldest, already-held seminars.
+Both regressions are from 2026-12-09, when every Publish run failed for a day although
+nothing upstream was wrong: cee's ICS dropped its seven oldest, already-held seminars,
+and materials lost its one past event with a real title, leaving the untitled spring
+series as nearly the whole feed.
 """
 
 from __future__ import annotations
@@ -11,7 +13,7 @@ from datetime import UTC, datetime
 
 from tests.support import FIXTURES
 from upcoming.build import build_from_file
-from upcoming.validate import gate_diff_threshold
+from upcoming.validate import gate_diff_threshold, gate_placeholder_rate
 
 NOW = datetime(2026, 12, 9, 9, 13, tzinfo=UTC)
 
@@ -78,3 +80,18 @@ def test_the_build_hands_its_clock_to_the_gate(registry) -> None:
 
     assert build_from_file(feed, source, previous=previous, now=september).status == "ok"
     assert build_from_file(feed, source, previous=previous).status == "failed"
+
+
+def test_materials_tolerates_an_untitled_spring_series(registry) -> None:
+    """The materials regression: 14 of 16 synthesized once its titled event had passed."""
+    events = [Stub(f"t{i}", title_is_placeholder=True) for i in range(14)]
+    events += [Stub("symposium"), Stub("hyperuniformity")]
+    result = gate_placeholder_rate(events, registry.by_slug("materials"))
+    assert result.result == "pass", result.detail
+
+
+def test_materials_still_alerts_when_every_title_is_synthesized(registry) -> None:
+    """The band is wide, not open: losing the symposium's real title too should alert."""
+    events = [Stub(f"t{i}", title_is_placeholder=True) for i in range(16)]
+    result = gate_placeholder_rate(events, registry.by_slug("materials"))
+    assert result.result == "fail"
