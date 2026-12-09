@@ -1,6 +1,6 @@
 {
   "note": "Internal bookkeeping, not a published contract. Cache validators for conditional requests, and when each source's event pages were last scraped. See status.json for feed health.",
-  "generatedAt": "2026-12-09T00:26:47Z",
+  "generatedAt": "2026-12-09T01:11:35Z",
   "sources": {
     "ai": {
       "etag": "\"1796742119\"",
@@ -25,7 +25,7 @@
     "citp": {
       "etag": "\"1796740873\"",
       "lastModified": "Tue, 08 Dec 2026 14:41:13 GMT",
-      "lastEnrichedAt": "2026-12-08T18:41:02Z"
+      "lastEnrichedAt": "2026-12-09T01:11:16Z"
     },
     "dais": {
       "etag": "\"1796742120\"",
@@ -60,7 +60,7 @@
     "orfe": {
       "etag": "\"1796663717\"",
       "lastModified": "Mon, 07 Dec 2026 17:15:17 GMT",
-      "lastEnrichedAt": "2026-12-08T18:41:02Z"
+      "lastEnrichedAt": "2026-12-09T01:11:16Z"
     },
     "quantum": {
       "etag": "\"1796329073\"",
