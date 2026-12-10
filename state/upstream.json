@@ -1,6 +1,6 @@
 {
   "note": "Internal bookkeeping, not a published contract. Cache validators for conditional requests, and when each source's event pages were last scraped. See status.json for feed health.",
-  "generatedAt": "2026-12-10T04:14:34Z",
+  "generatedAt": "2026-12-10T05:13:55Z",
   "sources": {
     "ai": {
       "etag": "\"1796856098\"",
@@ -33,8 +33,8 @@
       "lastEnrichedAt": "2026-12-09T13:02:15Z"
     },
     "ece": {
-      "etag": "\"1796856097\"",
-      "lastModified": "Wed, 09 Dec 2026 22:41:37 GMT",
+      "etag": "\"1796879631\"",
+      "lastModified": "Thu, 10 Dec 2026 05:13:51 GMT",
       "lastEnrichedAt": "2026-12-09T13:02:15Z"
     },
     "kellercenter": {
@@ -43,8 +43,8 @@
       "lastEnrichedAt": "2026-10-19T17:02:39Z"
     },
     "mae": {
-      "etag": "\"1796855525\"",
-      "lastModified": "Wed, 09 Dec 2026 22:32:05 GMT",
+      "etag": "\"1796879632\"",
+      "lastModified": "Thu, 10 Dec 2026 05:13:52 GMT",
       "lastEnrichedAt": "2026-12-09T13:02:15Z"
     },
     "materials": {
@@ -58,8 +58,8 @@
       "lastEnrichedAt": "2026-12-09T13:02:15Z"
     },
     "orfe": {
-      "etag": "\"1796855607\"",
-      "lastModified": "Wed, 09 Dec 2026 22:33:27 GMT",
+      "etag": "\"1796879212\"",
+      "lastModified": "Thu, 10 Dec 2026 05:06:52 GMT",
       "lastEnrichedAt": "2026-12-10T02:18:27Z"
     },
     "quantum": {
@@ -68,8 +68,8 @@
       "lastEnrichedAt": "2026-12-09T13:02:15Z"
     },
     "robotics": {
-      "etag": "\"1796856099\"",
-      "lastModified": "Wed, 09 Dec 2026 22:41:39 GMT",
+      "etag": "\"1796879633\"",
+      "lastModified": "Thu, 10 Dec 2026 05:13:53 GMT",
       "lastEnrichedAt": "2026-12-09T13:02:15Z"
     }
   }
