@@ -105,54 +105,6 @@
     "mappingConflict": false
   },
   {
-    "id": "dais:ps_events:4686:delta:0",
-    "guid": "ps_events:4686:delta:0",
-    "sources": [
-      "dais"
-    ],
-    "platform": "princeton-site-builder",
-    "startsAt": "2026-11-11T20:00:00Z",
-    "endsAt": "2026-11-11T21:00:00Z",
-    "startTime": "2026-11-11T15:00:00",
-    "endTime": "2026-11-11T16:00:00",
-    "timezone": "America/New_York",
-    "title": "Responsible AI: From Images to Structured Data",
-    "speakers": [],
-    "speaker": "",
-    "affiliation": "",
-    "series": "",
-    "tags": [],
-    "purposes": [
-      "engineering-newsletter",
-      "dais-newsletter"
-    ],
-    "rawCategories": [],
-    "unmappedTags": [],
-    "location": {
-      "name": "",
-      "id": "",
-      "detail": ""
-    },
-    "urlRef": "https://dais.princeton.edu/events/2026/responsible-ai-images-structured-data",
-    "content": "",
-    "rawEventDetails": "",
-    "rawExtractAbstract": "",
-    "rawExtractBio": "",
-    "cancelled": "",
-    "bannerImage": "",
-    "itemType": "advertisement",
-    "summaryRaw": "Responsible AI: From Images to Structured Data",
-    "locationRaw": "",
-    "mappingRules": [
-      "dais:summary-is-title"
-    ],
-    "locationRule": "declined",
-    "summaryRest": "",
-    "titleSource": "ics",
-    "titleIsPlaceholder": false,
-    "mappingConflict": false
-  },
-  {
     "id": "ai:ps_events:4301:delta:0",
     "guid": "ps_events:4301:delta:0",
     "sources": [
@@ -354,54 +306,6 @@
     "mappingConflict": false
   },
   {
-    "id": "dais:ps_events:4796:delta:0",
-    "guid": "ps_events:4796:delta:0",
-    "sources": [
-      "dais"
-    ],
-    "platform": "princeton-site-builder",
-    "startsAt": "2026-11-12T17:30:00Z",
-    "endsAt": "2026-11-12T18:30:00Z",
-    "startTime": "2026-11-12T12:30:00",
-    "endTime": "2026-11-12T13:30:00",
-    "timezone": "America/New_York",
-    "title": "Princeton Language + Intelligence Lunch Series - By Invitation Only",
-    "speakers": [],
-    "speaker": "",
-    "affiliation": "",
-    "series": "",
-    "tags": [],
-    "purposes": [
-      "engineering-newsletter",
-      "dais-newsletter"
-    ],
-    "rawCategories": [],
-    "unmappedTags": [],
-    "location": {
-      "name": "-",
-      "id": "",
-      "detail": ""
-    },
-    "urlRef": "https://dais.princeton.edu/events/2026/princeton-language-intelligence-lunch-series-invitation-only-0",
-    "content": "Yida Yin, PhD Candidate in Computer Science Jeffrey Cheng, PhD Candidate in Computer Science The seminar recording will be posted at pli.princeton.edu shortly after the event.",
-    "rawEventDetails": "Details Event Description Yida Yin, PhD Candidate in Computer Science Jeffrey Cheng, PhD Candidate in Computer Science The seminar recording will be posted at pli.princeton.edu shortly after the event.",
-    "rawExtractAbstract": "",
-    "rawExtractBio": "",
-    "cancelled": "",
-    "bannerImage": "",
-    "itemType": "advertisement",
-    "summaryRaw": "Princeton Language + Intelligence Lunch Series - By Invitation Only",
-    "locationRaw": "-",
-    "mappingRules": [
-      "dais:summary-is-title"
-    ],
-    "locationRule": "whole",
-    "summaryRest": "",
-    "titleSource": "ics",
-    "titleIsPlaceholder": false,
-    "mappingConflict": false
-  },
-  {
     "id": "citp:ps_events:5261:delta:8",
     "guid": "ps_events:5261:delta:8",
     "sources": [
@@ -571,54 +475,6 @@
     "mappingConflict": false
   },
   {
-    "id": "dais:ps_events:4841:delta:0",
-    "guid": "ps_events:4841:delta:0",
-    "sources": [
-      "dais"
-    ],
-    "platform": "princeton-site-builder",
-    "startsAt": "2026-11-12T22:00:00Z",
-    "endsAt": "2026-11-12T23:15:00Z",
-    "startTime": "2026-11-12T17:00:00",
-    "endTime": "2026-11-12T18:15:00",
-    "timezone": "America/New_York",
-    "title": "Faith & Culture Speaker Series",
-    "speakers": [],
-    "speaker": "",
-    "affiliation": "",
-    "series": "",
-    "tags": [],
-    "purposes": [
-      "engineering-newsletter",
-      "dais-newsletter"
-    ],
-    "rawCategories": [],
-    "unmappedTags": [],
-    "location": {
-      "name": "McCosh",
-      "id": "",
-      "detail": "28"
-    },
-    "urlRef": "https://dais.princeton.edu/events/2026/faith-culture-speaker-series",
-    "content": "",
-    "rawEventDetails": "",
-    "rawExtractAbstract": "",
-    "rawExtractBio": "",
-    "cancelled": "",
-    "bannerImage": "",
-    "itemType": "advertisement",
-    "summaryRaw": "Faith & Culture Speaker Series",
-    "locationRaw": "McCosh 28",
-    "mappingRules": [
-      "dais:summary-is-title"
-    ],
-    "locationRule": "unambiguous_room",
-    "summaryRest": "",
-    "titleSource": "ics",
-    "titleIsPlaceholder": false,
-    "mappingConflict": false
-  },
-  {
     "id": "ai:ps_events:4346:delta:0",
     "guid": "ps_events:4346:delta:0",
     "sources": [
@@ -658,54 +514,6 @@
     "locationRaw": "PU Press Building (PAI, formally the AI Lab), Room 274",
     "mappingRules": [
       "ai:title"
-    ],
-    "locationRule": "comma_room",
-    "summaryRest": "",
-    "titleSource": "ics",
-    "titleIsPlaceholder": false,
-    "mappingConflict": false
-  },
-  {
-    "id": "dais:ps_events:4806:delta:0",
-    "guid": "ps_events:4806:delta:0",
-    "sources": [
-      "dais"
-    ],
-    "platform": "princeton-site-builder",
-    "startsAt": "2026-11-13T15:00:00Z",
-    "endsAt": "2026-11-13T16:00:00Z",
-    "startTime": "2026-11-13T10:00:00",
-    "endTime": "2026-11-13T11:00:00",
-    "timezone": "America/New_York",
-    "title": "Agent Skill Sharing Session",
-    "speakers": [],
-    "speaker": "",
-    "affiliation": "",
-    "series": "",
-    "tags": [],
-    "purposes": [
-      "engineering-newsletter",
-      "dais-newsletter"
-    ],
-    "rawCategories": [],
-    "unmappedTags": [],
-    "location": {
-      "name": "Princeton University Press",
-      "id": "",
-      "detail": "274"
-    },
-    "urlRef": "https://dais.princeton.edu/events/2026/agent-skill-sharing-session",
-    "content": "AI agents are changing research faster than any of us can keep up with alone. Someone in this building has likely already automated the literature review you dread or the figure pipeline you keep rebuilding, but these tricks rarely leave individual setups. This bi-weekly session is about changing that, so we stop reinventing workflows and start building on each other\u2019s.The rule is simple: if you attend, you share. Bring one skill, workflow, or trick you created or adapted. No preparation expected, a casual 5-minute on-the-fly demo or explanation is plenty!",
-    "rawEventDetails": "Details Event Description AI agents are changing research faster than any of us can keep up with alone. Someone in this building has likely already automated the literature review you dread or the figure pipeline you keep rebuilding, but these tricks rarely leave individual setups. This bi-weekly session is about changing that, so we stop reinventing workflows and start building on each other\u2019s. The rule is simple: if you attend, you share. Bring one skill, workflow, or trick you created or adapted. No preparation expected, a casual 5-minute on-the-fly demo or explanation is plenty!",
-    "rawExtractAbstract": "",
-    "rawExtractBio": "",
-    "cancelled": "",
-    "bannerImage": "",
-    "itemType": "advertisement",
-    "summaryRaw": "Agent Skill Sharing Session",
-    "locationRaw": "Princeton University Press, 274",
-    "mappingRules": [
-      "dais:summary-is-title"
     ],
     "locationRule": "comma_room",
     "summaryRest": "",
@@ -761,102 +569,6 @@
     "mappingConflict": false
   },
   {
-    "id": "dais:ps_events:4781:delta:0",
-    "guid": "ps_events:4781:delta:0",
-    "sources": [
-      "dais"
-    ],
-    "platform": "princeton-site-builder",
-    "startsAt": "2026-11-13T15:30:00Z",
-    "endsAt": "2026-11-13T17:00:00Z",
-    "startTime": "2026-11-13T10:30:00",
-    "endTime": "2026-11-13T12:00:00",
-    "timezone": "America/New_York",
-    "title": "Automated Social Epistemology: Language Models in Scientific Peer Review",
-    "speakers": [],
-    "speaker": "",
-    "affiliation": "",
-    "series": "",
-    "tags": [],
-    "purposes": [
-      "engineering-newsletter",
-      "dais-newsletter"
-    ],
-    "rawCategories": [],
-    "unmappedTags": [],
-    "location": {
-      "name": "Bendheim House",
-      "id": "",
-      "detail": "103"
-    },
-    "urlRef": "https://dais.princeton.edu/events/2026/automated-social-epistemology-language-models-scientific-peer-review",
-    "content": "Hosted by Natural and Artificial Minds Speaker: Mel Andrews, Postdoctoral Research Associate, Center for Information Technology Policy and Natural and Artificial Minds Talk abstract: The proliferation of large language models (LLMs) has sparked debate over the prospect of automating peer review in scientific publishing and funding allocation. Not all human tasks, however, are amenable to automation. The feasibility and even the conceptual coherence of automation depend on prior commitments to an account of peer review. Proposals for automated",
-    "rawEventDetails": "Details Event Description Hosted by Natural and Artificial Minds Speaker: Mel Andrews, Postdoctoral Research Associate, Center for Information Technology Policy and Natural and Artificial Minds Talk abstract: The proliferation of large language models (LLMs) has sparked debate over the prospect of automating peer review in scientific publishing and funding allocation. Not all human tasks, however, are amenable to automation. The feasibility and even the conceptual coherence of automation depend on prior commitments to an account of peer review. Proposals for automated reviewing treat performance at the task of peer review as a benchmark, i.e., something that can be captured under quantitative, unitary, scalar, context-independent model evaluation practices. The benchmarking of review is revelatory of particular commitments to the nature of the task, which, taken together, we dub the measurement account of peer review. This account, we argue, is not epistemically coherent, and further, negates the social-epistemic nature of both scientific knowledge production and science evaluation. An eye to the historical development of peer reviewing practices reveals two compelling alternatives: the correspondence account and the democratic account of peer review. On these historically-backed accounts, peer review comes out resistant to attempts at automation. If peer review is indeed an irreducibly social-epistemic practice, offloading the task to LLMs or related technologies would not be an automation of peer review but rather a replacement of peer review with something wholly unlike it. This leaves open the question of whether peer review is a desirable institution to uphold in the context of modern science.",
-    "rawExtractAbstract": "",
-    "rawExtractBio": "",
-    "cancelled": "",
-    "bannerImage": "",
-    "itemType": "advertisement",
-    "summaryRaw": "Automated Social Epistemology: Language Models in Scientific Peer Review",
-    "locationRaw": "Bendheim House 103",
-    "mappingRules": [
-      "dais:summary-is-title"
-    ],
-    "locationRule": "unambiguous_room",
-    "summaryRest": "",
-    "titleSource": "ics",
-    "titleIsPlaceholder": false,
-    "mappingConflict": false
-  },
-  {
-    "id": "dais:ps_events:4776:delta:0",
-    "guid": "ps_events:4776:delta:0",
-    "sources": [
-      "dais"
-    ],
-    "platform": "princeton-site-builder",
-    "startsAt": "2026-11-13T16:00:00Z",
-    "endsAt": "2026-11-13T17:00:00Z",
-    "startTime": "2026-11-13T11:00:00",
-    "endTime": "2026-11-13T12:00:00",
-    "timezone": "America/New_York",
-    "title": "Compositional Design and Operation of Society-Critical Autonomous Systems",
-    "speakers": [],
-    "speaker": "",
-    "affiliation": "",
-    "series": "",
-    "tags": [],
-    "purposes": [
-      "engineering-newsletter",
-      "dais-newsletter"
-    ],
-    "rawCategories": [],
-    "unmappedTags": [],
-    "location": {
-      "name": "",
-      "id": "",
-      "detail": ""
-    },
-    "urlRef": "https://dais.princeton.edu/events/2026/compositional-design-and-operation-society-critical-autonomous-systems",
-    "content": "",
-    "rawEventDetails": "Speaker Gioele Zardini Affiliation MIT Details Event Description Abstract Complex engineered systems can no longer be designed by optimizing components in isolation. In domains such as autonomy, mobility, and other society-critical infrastructures, system-level performance emerges from tightly coupled choices across hardware, software, control, operations, infrastructure, and policy. Moreover, these choices are distributed across abstraction levels and stakeholders, and the same subsystem is often both a system in its own right and a component of a larger one. This calls for a compositional approach to design: one that can represent interdependence, capture trade-offs across scales and disciplines, and remain computationally tractable. In this talk, he will present a framework for the compositional co-design of complex systems, drawing on optimization, control, and applied category theory. The central idea is to model components and their interconnections in a modular way, so that large design problems can be assembled, queried, and solved systematically from smaller ones. This perspective gives rise to a new class of compositional optimization problems, in which design trade-offs are expressed structurally and solved through algorithms that exploit interconnection and feedback, rather than collapsing everything into a monolithic formulation. He will illustrate the framework through examples spanning autonomous systems and future mobility, showing how it supports task-driven design across levels: from the choice of algorithms and components in autonomous vehicles to the co-design of services, operations, infrastructure, and policies in intermodal mobility systems. These examples highlight how compositional design can unify heterogeneous models and objectives, enable collaboration across disciplines, and provide quantitative tools to reason about the societal impact of emerging technologies. He will conclude by outlining ongoing efforts that extend this framework toward uncertainty-aware and adaptive design, including distributional formulations of co-design problems, online learning with embedded black-box components, and broader questions at the intersection of compositional optimization, strategic interaction, and multi-stakeholder system design. Biography Gioele is the Rudge (1948) and Nancy Allen Assistant Professor at Massachusetts Institute of Technology, where he is a Principal Investigator in the Laboratory for Information and Decision Systems (LIDS), a faculty member in the Department of Civil and Environmental Engineering (CEE), and an affiliate faculty member with the Institute for Data, Systems, and Society (IDSS). Since joining MIT in Fall 2024, he has been building a research program at the intersection of optimization, control, autonomy, and complex systems design. Driven by societal challenges, the goal of his research is to develop efficient computational tools and algorithmic approaches to formulate and solve complex, interconnected system design and autonomous decision-making problems. His interests include the co-design of complex systems, all the way from future mobility systems to autonomous systems, compositionality in engineering, planning, and control, and game theory. He is also the lead PI of an AFOSR Center of Excellence on compositional optimization. He is also the knowledge manager of the World Infrastructure Forum. He received his doctoral degree from ETH Zurich in 2024, where he had previously earned both his B.Sc. in Mechanical Engineering and his M.Sc. in Robotics, Systems, and Control. Before joining MIT, he was a Postdoctoral Scholar at Stanford University for 6 months and held visiting positions at nuTonomy Singapore (later Aptiv, now Motional), Stanford, and MIT. He is the creator of Autonomy Talks, an international seminar series fostering broad and diverse exchange on autonomy research, and has organized influential workshops on compositionality and architectures at CDC, ICRA, and ITSC. He is the recipient of the ETH Medal for his doctoral thesis, the 2025 DARPA Young Faculty Award (YFA), the 2026 Maseeh Excellence in Teaching Award in CEE at MIT, a paper award at the 4th Applied Category Theory Conference, the Best Paper Award (1st Place) at the 24th IEEE International Conference on Intelligent Transportation Systems (ITSC), DoE, MIT, AFOSR, SIDARA, and Amazon awards.",
-    "rawExtractAbstract": "",
-    "rawExtractBio": "",
-    "cancelled": "",
-    "bannerImage": "",
-    "itemType": "advertisement",
-    "summaryRaw": "Compositional Design and Operation of Society-Critical Autonomous Systems",
-    "locationRaw": "",
-    "mappingRules": [
-      "dais:summary-is-title"
-    ],
-    "locationRule": "declined",
-    "summaryRest": "",
-    "titleSource": "ics",
-    "titleIsPlaceholder": false,
-    "mappingConflict": false
-  },
-  {
     "id": "ai:ps_events:4281:delta:0",
     "guid": "ps_events:4281:delta:0",
     "sources": [
@@ -896,54 +608,6 @@
     "locationRaw": "Robertson 016",
     "mappingRules": [
       "ai:title"
-    ],
-    "locationRule": "unambiguous_room",
-    "summaryRest": "",
-    "titleSource": "ics",
-    "titleIsPlaceholder": false,
-    "mappingConflict": false
-  },
-  {
-    "id": "dais:ps_events:4766:delta:0",
-    "guid": "ps_events:4766:delta:0",
-    "sources": [
-      "dais"
-    ],
-    "platform": "princeton-site-builder",
-    "startsAt": "2026-11-13T17:00:00Z",
-    "endsAt": "2026-11-13T18:00:00Z",
-    "startTime": "2026-11-13T12:00:00",
-    "endTime": "2026-11-13T13:00:00",
-    "timezone": "America/New_York",
-    "title": "Learning treatment effects and mechanisms in AI model evaluation",
-    "speakers": [],
-    "speaker": "",
-    "affiliation": "",
-    "series": "",
-    "tags": [],
-    "purposes": [
-      "engineering-newsletter",
-      "dais-newsletter"
-    ],
-    "rawCategories": [],
-    "unmappedTags": [],
-    "location": {
-      "name": "Robertson",
-      "id": "",
-      "detail": "016"
-    },
-    "urlRef": "https://dais.princeton.edu/events/2026/learning-treatment-effects-and-mechanisms-ai-model-evaluation",
-    "content": "Hosted by Data-Driven Social Science Speaker: Apoorva Lal, Research Scientist, OpenAI Large language models offer new ways to improve both the precision and interpretation of randomized experiments, especially in settings where a model component (weights, sysprompts etc) itself is the randomized treatment. The first paper studies AI-generated predictions as auxiliary covariates in standard regression adjustment and demonstrates that traditional regression machinery can be used fruitfully in conjunction with zero-shot or fine-tuned LLM predictions for precision",
-    "rawEventDetails": "Details Event Description Hosted by Data-Driven Social Science Speaker: Apoorva Lal, Research Scientist, OpenAI Large language models offer new ways to improve both the precision and interpretation of randomized experiments, especially in settings where a model component (weights, sysprompts etc) itself is the randomized treatment. The first paper studies AI-generated predictions as auxiliary covariates in standard regression adjustment and demonstrates that traditional regression machinery can be used fruitfully in conjunction with zero-shot or fine-tuned LLM predictions for precision gains, and appropriately calibrated adjustment has an asymptotic \u201cdo no harm\u201d property when predictions are uninformative. The second paper proposes a complementary framework for investigating mechanisms expressed in text. LLM graders and/or embeddings would identify interpretable binary indicators, M_j, representing hypothesized mechanisms, with coding rules and predictive validity assessed on held-out data. We then propose estimators that plug these learned hypotheses into Baron\u2013Kenny-style mediation regressions and complementary difference-in-differences regressions that compare treatment\u2013control contrasts across settings with high versus low mechanism prevalence are consistent for learning effect mechanisms. Lunch will be provided.",
-    "rawExtractAbstract": "",
-    "rawExtractBio": "",
-    "cancelled": "",
-    "bannerImage": "",
-    "itemType": "advertisement",
-    "summaryRaw": "Learning treatment effects and mechanisms in AI model evaluation",
-    "locationRaw": "Robertson 016",
-    "mappingRules": [
-      "dais:summary-is-title"
     ],
     "locationRule": "unambiguous_room",
     "summaryRest": "",
