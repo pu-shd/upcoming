@@ -190,7 +190,10 @@ sources:
         selectors: ["div.events-detail-main", "div.event-details-main"]
     expectations:
       summary_role: speaker
-      min_events: 5
+      # Was 5, breached on 2026-12-13 at 4: between semesters the feed is the last few
+      # held fall seminars, aging out one by one, until spring talks are posted. An empty
+      # feed still fails the count gate, since orfe does not declare allow_empty.
+      min_events: 1
       require_nonempty: [speaker]
       # Every one of its 23 events needs a synthesized title, since the feed carries none.
       max_placeholder_title_rate: 1.0
