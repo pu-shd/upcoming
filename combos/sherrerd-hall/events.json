@@ -49,60 +49,6 @@
     "mappingConflict": false
   },
   {
-    "id": "citp:ps_events:5261:delta:8",
-    "guid": "ps_events:5261:delta:8",
-    "sources": [
-      "citp"
-    ],
-    "platform": "princeton-site-builder",
-    "startsAt": "2026-11-12T20:00:00Z",
-    "endsAt": "2026-11-12T21:00:00Z",
-    "startTime": "2026-11-12T15:00:00",
-    "endTime": "2026-11-12T16:00:00",
-    "timezone": "America/New_York",
-    "title": "Bias in AI Reading Group",
-    "speakers": [],
-    "speaker": "",
-    "affiliation": "",
-    "series": "Artificial Intelligence,Data Science & Society",
-    "tags": [
-      "ai",
-      "data-science"
-    ],
-    "purposes": [
-      "engineering-newsletter",
-      "dais-newsletter"
-    ],
-    "rawCategories": [
-      "Artificial Intelligence",
-      "Data Science & Society"
-    ],
-    "unmappedTags": [],
-    "location": {
-      "name": "Sherrerd Hall",
-      "id": "",
-      "detail": "008"
-    },
-    "urlRef": "https://citp.princeton.edu/events/2026/bias-ai-reading-group-0",
-    "content": "This reading group focuses on justice, bias and fairness concerns in AI from a wide range of disciplinary perspectives\u2014including CS, law, philosophy, and STS. The group is open to anyone interested, regardless of whether bias/fairness is your primary research focus. For an example of the kinds of topics we have discussed in the past, check out our reading list from",
-    "rawEventDetails": "Details Event Description This reading group focuses on justice, bias and fairness concerns in AI from a wide range of disciplinary perspectives\u2014including CS, law, philosophy, and STS. The group is open to anyone interested, regardless of whether bias/fairness is your primary research focus. For an example of the kinds of topics we have discussed in the past, check out our reading list from the previous three semesters. Here are all the details for this semester of planned meeting dates. Sessions take a variety of formats, including book club discussions, presentations of work in progress/recent work by members, presentations of papers in the research area or series of papers on a theme, and guest speakers. If you have any questions, feel free to reach out to Patty Liu ( [email protected] ) or Kara Schechtman ( [email protected] ). Sign up for our mailing list to get regular updates.",
-    "rawExtractAbstract": "",
-    "rawExtractBio": "",
-    "cancelled": "",
-    "bannerImage": "",
-    "itemType": "advertisement",
-    "summaryRaw": "Bias in AI Reading Group",
-    "locationRaw": "Sherrerd Hall 008",
-    "mappingRules": [
-      "citp:title"
-    ],
-    "locationRule": "unambiguous_room",
-    "summaryRest": "",
-    "titleSource": "ics",
-    "titleIsPlaceholder": false,
-    "mappingConflict": false
-  },
-  {
     "id": "citp:ps_events:5146:delta:0",
     "guid": "ps_events:5146:delta:0",
     "sources": [
@@ -895,7 +841,7 @@
     "startTime": "2027-03-02T12:15:00",
     "endTime": "2027-03-02T13:15:00",
     "timezone": "America/New_York",
-    "title": "A Talk by Eddie Yang",
+    "title": "The Competence-Loyalty Trade-off in AI",
     "speakers": [
       {
         "name": "Eddie Yang",
@@ -917,23 +863,23 @@
       "id": "",
       "detail": "306"
     },
-    "urlRef": "https://citp.princeton.edu/events/2027/eddie-yang",
-    "content": "Talk information: TBABio:Eddie Yang is an assistant professor of political science at Purdue University. His research focuses on the political origins of model behavior and how politics reshape state power and knowledge production through AI. Yang received his Ph.D. in political science from UCSD. His work has appeared in Nature, PNAS, and American Journal of Political Science, among other outletsIf you need an accommodation for a disability please contact Jean Butcher at butcher@princeton.edu",
+    "urlRef": "https://citp.princeton.edu/events/2027/eddie-yang-competence-loyalty-trade-ai",
+    "content": "Talk information: TBABio:Eddie Yang is an assistant professor of political science at Purdue University. His research focuses on the political origins of model behavior and how politics reshape state power and knowledge production through AI. Yang received his Ph.D. in political science from UCSD. His work has appeared in Nature, PNAS, and American Journal of Political Science, among other outletsThis talk will not be livestreamed or recorded.If you need an accommodation for a disability please contact Jean Butcher at",
     "rawEventDetails": "Details Event Description Talk information: TBA Bio: Eddie Yang is an assistant professor of political science at Purdue University. His research focuses on the political origins of model behavior and how politics reshape state power and knowledge production through AI. Yang received his Ph.D. in political science from UCSD. His work has appeared in Nature, PNAS, and American Journal of Political Science, among other outlets If you need an accommodation for a disability please contact Jean Butcher at [email protected] at least one week prior to the event. Sponsorship of an event does not constitute institutional endorsement of external speakers or views presented.",
     "rawExtractAbstract": "",
     "rawExtractBio": "",
     "cancelled": "",
     "bannerImage": "",
     "itemType": "advertisement",
-    "summaryRaw": "Eddie Yang",
+    "summaryRaw": "Eddie Yang - The Competence-Loyalty Trade-off in AI",
     "locationRaw": "Sherrerd Hall 306",
     "mappingRules": [
-      "citp:bare-person-name"
+      "citp:speaker-dash-title"
     ],
     "locationRule": "unambiguous_room",
     "summaryRest": "",
-    "titleSource": "fallback-speaker",
-    "titleIsPlaceholder": true,
+    "titleSource": "ics",
+    "titleIsPlaceholder": false,
     "mappingConflict": false
   },
   {
