@@ -4,7 +4,8 @@ Both regressions are from 2026-12-09, when every Publish run failed for a day al
 nothing upstream was wrong: cee's ICS dropped its seven oldest, already-held seminars,
 and materials lost its one past event with a real title, leaving the untitled spring
 series as nearly the whole feed. On 2026-12-13 orfe followed: four fall seminars and
-nothing posted for spring, under a floor of five.
+nothing posted for spring, under a floor of five. citp's floor of five was lowered the
+same day, before it could trip.
 """
 
 from __future__ import annotations
@@ -108,3 +109,10 @@ def test_orfe_tolerates_a_break_with_four_fall_seminars_left(registry) -> None:
 def test_orfe_still_alerts_when_its_feed_empties(registry) -> None:
     """The floor is lowered, not removed: an empty orfe feed is still an outage."""
     assert gate_count_floor([], registry.by_slug("orfe")).result == "fail"
+
+
+def test_citp_tolerates_a_break_with_few_events_left(registry) -> None:
+    """citp shares orfe's floor of five, so the same thin calendar would trip it."""
+    events = [Stub(f"left-{i}") for i in range(2)]
+    assert gate_count_floor(events, registry.by_slug("citp")).result == "pass"
+    assert gate_count_floor([], registry.by_slug("citp")).result == "fail"
