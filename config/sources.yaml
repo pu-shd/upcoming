@@ -227,7 +227,10 @@ sources:
           then: { assign: { title: summary } }
     expectations:
       summary_role: rules
-      min_events: 5
+      # Was 5, lowered on 2026-12-14 alongside orfe's, which breached at 4 over the break.
+      # citp listed 16 then (8 in spring), so this is a precaution: a quiet calendar
+      # should not read as an outage. An empty feed still fails; citp is not allow_empty.
+      min_events: 1
       max_placeholder_title_rate: 0.5
 
   - slug: quantum
