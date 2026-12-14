@@ -3,7 +3,8 @@
 Both regressions are from 2026-12-09, when every Publish run failed for a day although
 nothing upstream was wrong: cee's ICS dropped its seven oldest, already-held seminars,
 and materials lost its one past event with a real title, leaving the untitled spring
-series as nearly the whole feed.
+series as nearly the whole feed. On 2026-12-13 orfe followed: four fall seminars and
+nothing posted for spring, under a floor of five.
 """
 
 from __future__ import annotations
@@ -13,7 +14,7 @@ from datetime import UTC, datetime
 
 from tests.support import FIXTURES
 from upcoming.build import build_from_file
-from upcoming.validate import gate_diff_threshold, gate_placeholder_rate
+from upcoming.validate import gate_count_floor, gate_diff_threshold, gate_placeholder_rate
 
 NOW = datetime(2026, 12, 9, 9, 13, tzinfo=UTC)
 
@@ -95,3 +96,15 @@ def test_materials_still_alerts_when_every_title_is_synthesized(registry) -> Non
     events = [Stub(f"t{i}", title_is_placeholder=True) for i in range(16)]
     result = gate_placeholder_rate(events, registry.by_slug("materials"))
     assert result.result == "fail"
+
+
+def test_orfe_tolerates_a_break_with_four_fall_seminars_left(registry) -> None:
+    """The orfe regression: upstream listed 4 held seminars and no spring ones yet."""
+    events = [Stub(f"fall-{i}", starts_at=f"2026-12-0{i + 1}T21:30:00Z") for i in range(4)]
+    result = gate_count_floor(events, registry.by_slug("orfe"))
+    assert result.result == "pass", result.detail
+
+
+def test_orfe_still_alerts_when_its_feed_empties(registry) -> None:
+    """The floor is lowered, not removed: an empty orfe feed is still an outage."""
+    assert gate_count_floor([], registry.by_slug("orfe")).result == "fail"
