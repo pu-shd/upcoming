@@ -1,56 +1,5 @@
 [
   {
-    "id": "cee:ps_events:2506:delta:0",
-    "guid": "ps_events:2506:delta:0",
-    "sources": [
-      "cee"
-    ],
-    "platform": "princeton-site-builder",
-    "startsAt": "2026-11-12T17:30:00Z",
-    "endsAt": "2026-11-12T18:30:00Z",
-    "startTime": "2026-11-12T12:30:00",
-    "endTime": "2026-11-12T13:30:00",
-    "timezone": "America/New_York",
-    "title": "William Pierson Field Lecture, featuring Professor Nicos Makris",
-    "speakers": [],
-    "speaker": "",
-    "affiliation": "",
-    "series": "Civil and Environmental Engineering",
-    "tags": [
-      "civil-environmental"
-    ],
-    "purposes": [
-      "engineering-newsletter"
-    ],
-    "rawCategories": [
-      "Civil and Environmental Engineering"
-    ],
-    "unmappedTags": [],
-    "location": {
-      "name": "Maeder Hall Auditorium",
-      "id": "",
-      "detail": ""
-    },
-    "urlRef": "https://cee.princeton.edu/events/william-pierson-field-lecture-featuring-professor-nicos-makris",
-    "content": "Cluster of Excellence in Engineering and Cultural HeritageAbstract: The uplifting and rocking of slender, free-standing structures when subjected to ground shaking may limit appreciably the seismic moments and shears that develop at their base. While the unparalleled seismic performance of rocking isolation has been documented with the through-the-centuries survival of several free-standing ancient temples; and careful post-earthquake observations in Japan during the 1940\u2019s suggested that the increasing size of",
-    "rawEventDetails": "Details Event Description Cluster of Excellence in Engineering and Cultural Heritage Abstract: The uplifting and rocking of slender, free-standing structures when subjected to ground shaking may limit appreciably the seismic moments and shears that develop at their base. While the unparalleled seismic performance of rocking isolation has been documented with the through-the-centuries survival of several free-standing ancient temples; and careful post-earthquake observations in Japan during the 1940\u2019s suggested that the increasing size of slender free-standing tombstones enhances their seismic stability; it was G. W. Housner (1963) who elucidated a size-frequency scale effect and explained that there is a safety margin between uplifting and overturning; and as the size of the column or the frequency of the excitation increases, this safety margin increases appreciably to the extent that tall, free-standing columns enjoy ample seismic stability. This talk revisits the important implications of this post-uplift dynamic stability and explains that the enhanced seismic stability originates from the difficulty to mobilize the rotational inertia of the free-standing column. As the size of the column increases, the seismic resistance (rotational inertia) increases with the square of the column size; whereas, the seismic demand (overturning moment) increases linearly with size. The same result applies to the articulated rocking frame given that its dynamic rocking esponse is identical to the rocking response of a solitary free-standing column with the same slenderness; yet, larger size. The talk concludes that the concept of rocking isolation is a unique seismic protection strategy for large, slender structures such as tall valley bridges\u2014not just at the limit-state but also at the operational state. Bio: Professor Nicos Makris, an internationally recognized expert in structural-earthquake engineering and structural mechanics-dynamics, is the Addy Family Centennial Professor in Civil Engineering at Southern Methodist University, Dallas, Texas. Makris received his Ph.D (1992) and Master of Science (1990) from the State University of New York at Buffalo, USA; while he holds a Diploma in Civil Engineering from the National Technical University, Athens, Greece (1988). He has previously served on the faculty of the University of Notre Dame, Indiana (1992-1996); the University of California, Berkeley (1996-2005); the University of Patras, Greece (2003-2 14) and the University of Central Florida (2014-2018). He has published more than 143 papers in archival journals, while he has supervised 16 Ph.D thesis and more than 40 MSc and 5th yea Diploma thesis. He has served as the Editor of the Journal Earthquakes and Structures; the A sociate Editor for the Journal of Engineering Mechanics, ASCE, and the Chair of the Dynamics Committee on the same Journal. He is a member of Academia Europaea \u201cThe Academy of Europe\u201d, a foreign member of the Serbian Academy of Sciences and Arts, a Fellow of the American Society of Civil Engineers (ASCE) and a distinguished Visiting Fellow of the Royal Academy of Engineering, UK; while, he has been honored with several international prizes and awards including the George W. Housner Structural Control &amp; Monitoring Medal and the J. James R. Croes Medal (two times) both from ASCE, the Walter L. Huber Civil Engineering Research Prize from ASCE, the T. K. Hsieh Award from the Institution of Civil Engineers, U.K., the Shah Family Innovation Prize from the Earthquake Engineering Research Institute (EERI), USA and the CAREER Award from the National Science Foundation, USA. During the years 2003-2009, Professor Makris has served as the Director of Reconstruction of the Temple of Zeus in Ancient Nemea, Greece. Lunch will be served at noon.",
-    "rawExtractAbstract": "",
-    "rawExtractBio": "",
-    "cancelled": "",
-    "bannerImage": "",
-    "itemType": "advertisement",
-    "summaryRaw": "William Pierson Field Lecture, featuring Professor Nicos Makris",
-    "locationRaw": "Maeder Hall Auditorium",
-    "mappingRules": [
-      "cee:summary-is-title"
-    ],
-    "locationRule": "whole",
-    "summaryRest": "",
-    "titleSource": "ics",
-    "titleIsPlaceholder": false,
-    "mappingConflict": false
-  },
-  {
     "id": "cee:ps_events:2526:delta:0",
     "guid": "ps_events:2526:delta:0",
     "sources": [
