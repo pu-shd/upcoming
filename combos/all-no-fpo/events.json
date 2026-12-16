@@ -4839,8 +4839,8 @@
     "mappingConflict": false
   },
   {
-    "id": "cs:https://www.cs.princeton.edu/events/princeton-symposium-millimeter-terahertz-light-sensing-1",
-    "guid": "https://www.cs.princeton.edu/events/princeton-symposium-millimeter-terahertz-light-sensing-1",
+    "id": "cs:https://www.cs.princeton.edu/events/princeton-symposium-millimeter-terahertz-light-sensing-0",
+    "guid": "https://www.cs.princeton.edu/events/princeton-symposium-millimeter-terahertz-light-sensing-0",
     "sources": [
       "cs"
     ],
@@ -4866,7 +4866,7 @@
       "id": "",
       "detail": ""
     },
-    "urlRef": "https://www.cs.princeton.edu/events/princeton-symposium-millimeter-terahertz-light-sensing-1",
+    "urlRef": "https://www.cs.princeton.edu/events/princeton-symposium-millimeter-terahertz-light-sensing-0",
     "content": "",
     "rawEventDetails": "",
     "rawExtractAbstract": "",
