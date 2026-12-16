@@ -1,6 +1,6 @@
 {
   "note": "Internal bookkeeping, not a published contract. Cache validators for conditional requests, and when each source's event pages were last scraped. See status.json for feed health.",
-  "generatedAt": "2026-12-16T23:21:33Z",
+  "generatedAt": "2026-12-16T23:41:31Z",
   "sources": {
     "ai": {
       "etag": "\"1797344834\"",
@@ -23,13 +23,13 @@
       "lastEnrichedAt": "2026-12-16T15:41:11Z"
     },
     "citp": {
-      "etag": "\"1797345823\"",
-      "lastModified": "Tue, 15 Dec 2026 14:43:43 GMT",
+      "etag": "\"1797464136\"",
+      "lastModified": "Wed, 16 Dec 2026 23:35:36 GMT",
       "lastEnrichedAt": "2026-12-16T19:41:18Z"
     },
     "dais": {
-      "etag": "\"1797344768\"",
-      "lastModified": "Tue, 15 Dec 2026 14:26:08 GMT",
+      "etag": "\"1797464489\"",
+      "lastModified": "Wed, 16 Dec 2026 23:41:29 GMT",
       "lastEnrichedAt": "2026-12-16T15:41:11Z"
     },
     "ece": {
@@ -43,8 +43,8 @@
       "lastEnrichedAt": "2026-10-19T17:02:39Z"
     },
     "mae": {
-      "etag": "\"1797397760\"",
-      "lastModified": "Wed, 16 Dec 2026 05:09:20 GMT",
+      "etag": "\"1797464136\"",
+      "lastModified": "Wed, 16 Dec 2026 23:35:36 GMT",
       "lastEnrichedAt": "2026-12-16T15:41:11Z"
     },
     "materials": {
@@ -53,8 +53,8 @@
       "lastEnrichedAt": "2026-12-16T15:41:11Z"
     },
     "nam": {
-      "etag": "\"1797268733\"",
-      "lastModified": "Mon, 14 Dec 2026 17:18:53 GMT",
+      "etag": "\"1797463913\"",
+      "lastModified": "Wed, 16 Dec 2026 23:31:53 GMT",
       "lastEnrichedAt": "2026-12-16T15:41:11Z"
     },
     "orfe": {
