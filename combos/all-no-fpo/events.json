@@ -5186,7 +5186,7 @@
       "detail": "222"
     },
     "urlRef": "https://materials.princeton.edu/events/2027/pmipccm-seminar-series-spring-2027-caglar-oskay-vanderbilt-university",
-    "content": "Abstract and bio coming soon.",
+    "content": "A Variational Quantum Approach to Solving Computational Mechanics ProblemsAbstract: Quantum computing is rapidly developing \u2013 while the revolution is not quite here yet, we see it in the horizon. In this talk, we will discuss recent progress towards the goal of implementing a general-purpose simulation platform for computational mechanics. As we expect to remain in Noisy Intermediate Scale Quantum or Early Fault Tolerant era (depending on your level of optimism) in the next few years, we will focus on hybrid (classical/quantum) algorithms that keep",
     "rawEventDetails": "Details Event Description Abstract and bio coming soon.",
     "rawExtractAbstract": "",
     "rawExtractBio": "",
@@ -5299,7 +5299,7 @@
       "detail": "222"
     },
     "urlRef": "https://materials.princeton.edu/events/2027/pmipccm-seminar-series-spring-2027-alejandro-strachan-purdue-university",
-    "content": "Abstract and bio coming soon.",
+    "content": "Physics and AI: Accelerating Chemistry and Materials Research from Molecules to Autonomous LabsAbstract: Physics-based simulations grounded in first principles are indispensable tools tounderstand and design materials. Machine learning (ML) and artificial intelligence (AI) arenow expanding what these tools can do. They enhance physics-based models, they providepredictive models, or digital twins, of resource-intensive simulations and experiments fordecision-making, and they contribute to the ideation, planning, and execution of",
     "rawEventDetails": "Details Event Description Abstract and bio coming soon.",
     "rawExtractAbstract": "",
     "rawExtractBio": "",
