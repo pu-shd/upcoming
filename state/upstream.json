@@ -1,26 +1,26 @@
 {
   "note": "Internal bookkeeping, not a published contract. Cache validators for conditional requests, and when each source's event pages were last scraped. See status.json for feed health.",
-  "generatedAt": "2026-12-16T15:21:46Z",
+  "generatedAt": "2026-12-16T15:41:37Z",
   "sources": {
     "ai": {
       "etag": "\"1797344834\"",
       "lastModified": "Tue, 15 Dec 2026 14:27:14 GMT",
-      "lastEnrichedAt": "2026-12-15T15:26:39Z"
+      "lastEnrichedAt": "2026-12-16T15:41:11Z"
     },
     "bioengineering": {
       "etag": "\"1797346930\"",
       "lastModified": "Tue, 15 Dec 2026 15:02:10 GMT",
-      "lastEnrichedAt": "2026-12-15T15:26:39Z"
+      "lastEnrichedAt": "2026-12-16T15:41:11Z"
     },
     "cbe": {
       "etag": "\"1797283446\"",
       "lastModified": "Mon, 14 Dec 2026 21:24:06 GMT",
-      "lastEnrichedAt": "2026-12-15T15:26:39Z"
+      "lastEnrichedAt": "2026-12-16T15:41:11Z"
     },
     "cee": {
       "etag": "\"1796856099\"",
       "lastModified": "Wed, 09 Dec 2026 22:41:39 GMT",
-      "lastEnrichedAt": "2026-12-15T15:26:39Z"
+      "lastEnrichedAt": "2026-12-16T15:41:11Z"
     },
     "citp": {
       "etag": "\"1797345823\"",
@@ -30,12 +30,12 @@
     "dais": {
       "etag": "\"1797344768\"",
       "lastModified": "Tue, 15 Dec 2026 14:26:08 GMT",
-      "lastEnrichedAt": "2026-12-15T15:26:39Z"
+      "lastEnrichedAt": "2026-12-16T15:41:11Z"
     },
     "ece": {
       "etag": "\"1797399249\"",
       "lastModified": "Wed, 16 Dec 2026 05:34:09 GMT",
-      "lastEnrichedAt": "2026-12-15T15:26:39Z"
+      "lastEnrichedAt": "2026-12-16T15:41:11Z"
     },
     "kellercenter": {
       "etag": "\"1792115290\"",
@@ -45,17 +45,17 @@
     "mae": {
       "etag": "\"1797397760\"",
       "lastModified": "Wed, 16 Dec 2026 05:09:20 GMT",
-      "lastEnrichedAt": "2026-12-15T15:26:39Z"
+      "lastEnrichedAt": "2026-12-16T15:41:11Z"
     },
     "materials": {
-      "etag": "\"1796855525\"",
-      "lastModified": "Wed, 09 Dec 2026 22:32:05 GMT",
-      "lastEnrichedAt": "2026-12-15T15:26:39Z"
+      "etag": "\"1797435247\"",
+      "lastModified": "Wed, 16 Dec 2026 15:34:07 GMT",
+      "lastEnrichedAt": "2026-12-16T15:41:11Z"
     },
     "nam": {
       "etag": "\"1797268733\"",
       "lastModified": "Mon, 14 Dec 2026 17:18:53 GMT",
-      "lastEnrichedAt": "2026-12-15T15:26:39Z"
+      "lastEnrichedAt": "2026-12-16T15:41:11Z"
     },
     "orfe": {
       "etag": "\"1797397758\"",
@@ -65,12 +65,12 @@
     "quantum": {
       "etag": "\"1797389352\"",
       "lastModified": "Wed, 16 Dec 2026 02:49:12 GMT",
-      "lastEnrichedAt": "2026-12-15T15:26:39Z"
+      "lastEnrichedAt": "2026-12-16T15:41:11Z"
     },
     "robotics": {
       "etag": "\"1797397761\"",
       "lastModified": "Wed, 16 Dec 2026 05:09:21 GMT",
-      "lastEnrichedAt": "2026-12-15T15:26:39Z"
+      "lastEnrichedAt": "2026-12-16T15:41:11Z"
     }
   }
 }
