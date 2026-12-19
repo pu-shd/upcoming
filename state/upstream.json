@@ -1,6 +1,6 @@
 {
   "note": "Internal bookkeeping, not a published contract. Cache validators for conditional requests, and when each source's event pages were last scraped. See status.json for feed health.",
-  "generatedAt": "2026-12-19T05:00:45Z",
+  "generatedAt": "2026-12-19T06:01:37Z",
   "sources": {
     "ai": {
       "etag": "\"1797469813\"",
@@ -25,7 +25,7 @@
     "citp": {
       "etag": "\"1797468560\"",
       "lastModified": "Thu, 17 Dec 2026 00:49:20 GMT",
-      "lastEnrichedAt": "2026-12-18T23:41:07Z"
+      "lastEnrichedAt": "2026-12-19T06:01:25Z"
     },
     "dais": {
       "etag": "\"1797520323\"",
@@ -33,8 +33,8 @@
       "lastEnrichedAt": "2026-12-18T16:01:53Z"
     },
     "ece": {
-      "etag": "\"1797572051\"",
-      "lastModified": "Fri, 18 Dec 2026 05:34:11 GMT",
+      "etag": "\"1797658449\"",
+      "lastModified": "Sat, 19 Dec 2026 05:34:09 GMT",
       "lastEnrichedAt": "2026-12-18T16:01:53Z"
     },
     "kellercenter": {
@@ -43,8 +43,8 @@
       "lastEnrichedAt": "2026-10-19T17:02:39Z"
     },
     "mae": {
-      "etag": "\"1797615391\"",
-      "lastModified": "Fri, 18 Dec 2026 17:36:31 GMT",
+      "etag": "\"1797657011\"",
+      "lastModified": "Sat, 19 Dec 2026 05:10:11 GMT",
       "lastEnrichedAt": "2026-12-18T16:01:53Z"
     },
     "materials": {
@@ -58,9 +58,9 @@
       "lastEnrichedAt": "2026-12-18T16:01:53Z"
     },
     "orfe": {
-      "etag": "\"1797570573\"",
-      "lastModified": "Fri, 18 Dec 2026 05:09:33 GMT",
-      "lastEnrichedAt": "2026-12-18T23:41:07Z"
+      "etag": "\"1797657225\"",
+      "lastModified": "Sat, 19 Dec 2026 05:13:45 GMT",
+      "lastEnrichedAt": "2026-12-19T06:01:25Z"
     },
     "quantum": {
       "etag": "\"1797468559\"",
@@ -68,8 +68,8 @@
       "lastEnrichedAt": "2026-12-18T16:01:53Z"
     },
     "robotics": {
-      "etag": "\"1797574538\"",
-      "lastModified": "Fri, 18 Dec 2026 06:15:38 GMT",
+      "etag": "\"1797660090\"",
+      "lastModified": "Sat, 19 Dec 2026 06:01:30 GMT",
       "lastEnrichedAt": "2026-12-18T16:01:53Z"
     }
   }
