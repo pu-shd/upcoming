@@ -988,62 +988,6 @@
     "mappingConflict": false
   },
   {
-    "id": "mae:ps_events:4936:delta:0",
-    "guid": "ps_events:4936:delta:0",
-    "sources": [
-      "mae"
-    ],
-    "platform": "princeton-site-builder",
-    "startsAt": "2026-11-20T20:00:00Z",
-    "endsAt": "2026-11-20T21:00:00Z",
-    "startTime": "2026-11-20T15:00:00",
-    "endTime": "2026-11-20T16:00:00",
-    "timezone": "America/New_York",
-    "title": "Nuclear Electric Propulsion Progress, Challenges, and the Path to High-Power Space Systems",
-    "speakers": [
-      {
-        "name": "Dr. Kurt Polzin",
-        "affiliation": "NASA"
-      }
-    ],
-    "speaker": "Dr. Kurt Polzin, NASA",
-    "affiliation": "NASA",
-    "series": "MAE Departmental Seminars",
-    "tags": [
-      "seminar"
-    ],
-    "purposes": [
-      "engineering-newsletter"
-    ],
-    "rawCategories": [
-      "MAE Departmental Seminars"
-    ],
-    "unmappedTags": [],
-    "location": {
-      "name": "Bowen Hall",
-      "id": "",
-      "detail": "222"
-    },
-    "urlRef": "https://mae.princeton.edu/events/2026/nuclear-electric-propulsion-progress-challenges-and-path-high-power-space-systems-0",
-    "content": "Abstract:Nuclear electric propulsion (NEP) offers the potential to fundamentally expand the capability and reach of spacecraft, but realizing that potential requires overcoming significant challenges in reactor technology, power conversion and distribution, thermal management, electric propulsion, and system integration. This seminar will examine the current state of NEP development, highlighting recent progress while exploring the demanding requirements associated with operating high-power systems continuously for years or even decades in the space environment. Particular attention",
-    "rawEventDetails": "Details Event Description Abstract: Nuclear electric propulsion (NEP) offers the potential to fundamentally expand the capability and reach of spacecraft, but realizing that potential requires overcoming significant challenges in reactor technology, power conversion and distribution, thermal management, electric propulsion, and system integration. This seminar will examine the current state of NEP development, highlighting recent progress while exploring the demanding requirements associated with operating high-power systems continuously for years or even decades in the space environment. Particular attention will be given to high-power electric propulsion, lightweight high-temperature radiators, radiation-tolerant power electronics, and the testing and evaluation infrastructure needed to mature these technologies and demonstrate integrated systems. The discussion will also consider an evolutionary path toward increasingly capable NEP systems, beginning with lower-power long-duration missions and building toward higher-power systems for human exploration and deep-space science. Finally, the seminar will examine the technology investments and national test and evaluation capabilities needed to turn this vision into a sustained spaceflight capability. Bio: Dr. Kurt Polzin is a senior aerospace engineer and internationally recognized expert in advanced space propulsion. He is from the George C. Marshall Space Flight Center and currently serves as NASA\u2019s Capability Manager for Advanced Propulsion within the Space Transportation Program, where he leads technology development activities spanning electric propulsion, green propellants, solar sails, and other advanced propulsion technologies. Previously, he served as Chief Engineer for NASA\u2019s Space Nuclear Propulsion portfolio as the engineering technical authority for a national, multi-agency effort to advance nuclear thermal and nuclear electric propulsion systems. Dr.Polzin has authored more than 150 technical publications and has conducted research and development in electric propulsion, plasma physics, nuclear propulsion, spacecraft power systems, and advanced space transportation. He is an AIAA Fellow and recipient of the AIAA Engineer of the Year and Plasma dynamics & Lasers Awards. Dr. Polzin received his B.S. in Aerospace Engineering from The Ohio State University and his M.A. and Ph.D. in Mechanical and Aerospace Engineering from Princeton University. Event Category MAE Departmental Seminars",
-    "rawExtractAbstract": "",
-    "rawExtractBio": "",
-    "cancelled": "",
-    "bannerImage": "",
-    "itemType": "advertisement",
-    "summaryRaw": "Nuclear Electric Propulsion Progress, Challenges, and the Path to High-Power Space Systems",
-    "locationRaw": "Bowen Hall 222",
-    "mappingRules": [
-      "mae:summary-is-title"
-    ],
-    "locationRule": "unambiguous_room",
-    "summaryRest": "",
-    "titleSource": "ics",
-    "titleIsPlaceholder": false,
-    "mappingConflict": false
-  },
-  {
     "id": "quantum:ps_events:4111:delta:0",
     "guid": "ps_events:4111:delta:0",
     "sources": [
