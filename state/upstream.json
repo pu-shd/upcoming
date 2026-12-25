@@ -1,6 +1,6 @@
 {
   "note": "Internal bookkeeping, not a published contract. Cache validators for conditional requests, and when each source's event pages were last scraped. See status.json for feed health.",
-  "generatedAt": "2026-12-25T05:10:24Z",
+  "generatedAt": "2026-12-25T06:16:08Z",
   "sources": {
     "ai": {
       "etag": "\"1797469813\"",
@@ -33,8 +33,8 @@
       "lastEnrichedAt": "2026-12-24T17:01:49Z"
     },
     "ece": {
-      "etag": "\"1798092964\"",
-      "lastModified": "Thu, 24 Dec 2026 06:16:04 GMT",
+      "etag": "\"1798179365\"",
+      "lastModified": "Fri, 25 Dec 2026 06:16:05 GMT",
       "lastEnrichedAt": "2026-12-24T17:01:49Z"
     },
     "kellercenter": {
@@ -68,8 +68,8 @@
       "lastEnrichedAt": "2026-12-24T17:01:49Z"
     },
     "robotics": {
-      "etag": "\"1798089009\"",
-      "lastModified": "Thu, 24 Dec 2026 05:10:09 GMT",
+      "etag": "\"1798179367\"",
+      "lastModified": "Fri, 25 Dec 2026 06:16:07 GMT",
       "lastEnrichedAt": "2026-12-24T17:01:49Z"
     }
   }
