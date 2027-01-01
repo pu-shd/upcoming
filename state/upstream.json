@@ -1,6 +1,6 @@
 {
   "note": "Internal bookkeeping, not a published contract. Cache validators for conditional requests, and when each source's event pages were last scraped. See status.json for feed health.",
-  "generatedAt": "2027-01-01T16:01:50Z",
+  "generatedAt": "2027-01-01T16:22:45Z",
   "sources": {
     "ai": {
       "etag": "\"1798742465\"",
